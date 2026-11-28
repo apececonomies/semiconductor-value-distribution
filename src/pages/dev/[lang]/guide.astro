@@ -1,0 +1,33 @@
+---
+import Base from "../../../layouts/Base.astro";
+import EvidenceBadge from "../../../components/EvidenceBadge.astro";
+import StatusBadge from "../../../components/StatusBadge.astro";
+import SourceNote from "../../../components/SourceNote.astro";
+import Demo from "../../../components/Demo.astro";
+import { t, type Lang } from "../../../i18n/ui";
+export function getStaticPaths() {
+  if (!(import.meta.env.DEV || import.meta.env.PUBLIC_SHOW_DEV)) return [];
+  return [{ params: { lang: "es" } }, { params: { lang: "en" } }];
+}
+const lang = Astro.params.lang as Lang;
+const alt = lang === "es" ? "/dev/en/guide" : "/dev/es/guide";
+const base = [["bg","#FFFFFF"],["ink","#0B1F3A"],["muted","#4A5C74"],["rule","#D8E0EA"],["tint","#F3F6FA"],["accent","#0A6FB8"],["accent-deep","#064A7A"]];
+const countries = ["twn","jpn","kor","chn","mys","sgp","phl","vnm","usa"];
+---
+<Base lang={lang} alt={alt} title={t(lang, "guide.title")}>
+  <h1>{t(lang, "guide.title")}</h1>
+  <section class="g"><h2>{t(lang, "guide.colors")}</h2>
+    <div class="swatches">{base.map(([k, v]) => <div class="sw"><i style={`background:var(--${k})`}></i><span>--{k} {v}</span></div>)}</div></section>
+  <section class="g"><h2>{t(lang, "guide.countries")}</h2>
+    <div class="swatches">{countries.map((c) => <div class="sw"><i style={`background:var(--c-${c})`}></i><span>{c.toUpperCase()}</span></div>)}</div></section>
+  <section class="g"><h2>{t(lang, "guide.type")}</h2>
+    <h1>Inter</h1><h2>Inter</h2><h3>Inter</h3><p>Public Sans. {t(lang, "home.lead")}</p></section>
+  <section class="g"><h2>{t(lang, "guide.ev")}</h2>
+    {(["A","B","C","D","E"] as const).map((g) => <EvidenceBadge grade={g} lang={lang} />)}</section>
+  <section class="g"><h2>{t(lang, "guide.st")}</h2>
+    {(["final","estimated","projection","partial","unavailable"] as const).map((k) => <StatusBadge kind={k} lang={lang} />)}</section>
+  <section class="g"><h2>{t(lang, "guide.source")}</h2>
+    <SourceNote lang={lang} source="Example source" date="2026-11-28" note="DEMO" /></section>
+  <section class="g"><h2>{t(lang, "guide.chart")}</h2>
+    <Demo lang={lang}><div class="bars">{[["twn",70],["jpn",55],["kor",48],["chn",40],["sgp",30]].map(([k, w]) => <div><span>{String(k).toUpperCase()}</span><i style={`width:${w}%;background:var(--c-${k})`}></i></div>)}</div></Demo></section>
+</Base>

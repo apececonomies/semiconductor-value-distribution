@@ -1,0 +1,5 @@
+---
+import { t, type Lang } from "../i18n/ui";
+const { grade, lang } = Astro.props as { grade: "A" | "B" | "C" | "D" | "E"; lang: Lang };
+---
+<span class="badge ev"><b>{grade}</b> {t(lang, `grade.${grade}`)}</span>

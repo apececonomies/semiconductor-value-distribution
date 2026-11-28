@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import { t, type Lang } from "../i18n/ui";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+---
+<Base lang={lang} alt={alt}>
+  <h1>{t(lang, "site.name")}</h1>
+  <p class="lead">{t(lang, "home.lead")}</p>
+  <div class="cols">
+    <div><h2>{t(lang, "home.q1.title")}</h2><p>{t(lang, "home.q1.body")}</p></div>
+    <div><h2>{t(lang, "home.q2.title")}</h2><p>{t(lang, "home.q2.body")}</p></div>
+  </div>
+  <p class="status">{t(lang, "home.status")}</p>
+</Base>

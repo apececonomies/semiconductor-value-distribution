@@ -1,0 +1,5 @@
+---
+import { t, type Lang } from "../i18n/ui";
+const { source, url, date, note, lang } = Astro.props as { source: string; url?: string; date: string; note?: string; lang: Lang };
+---
+<p class="source">{t(lang, "source.label")}: {url ? <a href={url} rel="noopener">{source}</a> : source}. {t(lang, "source.retrieved")} {date}.{note ? ` ${note}` : ""}</p>

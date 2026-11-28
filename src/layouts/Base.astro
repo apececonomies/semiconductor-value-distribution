@@ -1,0 +1,28 @@
+---
+import "../styles/global.css";
+import { t, type Lang } from "../i18n/ui";
+interface Props { lang: Lang; alt: string; title?: string }
+const { lang, alt, title } = Astro.props;
+const home = lang === "es" ? "/" : "/en/";
+const other: Lang = lang === "es" ? "en" : "es";
+const pageTitle = title ? `${title} | ${t(lang, "site.name")}` : t(lang, "site.name");
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{pageTitle}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" />
+  </head>
+  <body>
+    <header class="site-header"><div class="wrap bar">
+      <a class="brand" href={home}>{t(lang, "site.name")}</a>
+      <a class="lang" href={alt} hreflang={other} lang={other}>{t(other, "lang.name")}</a>
+    </div></header>
+    <main class="wrap"><slot /></main>
+    <footer class="site-footer"><div class="wrap">{t(lang, "footer.note")}</div></footer>
+  </body>
+</html>

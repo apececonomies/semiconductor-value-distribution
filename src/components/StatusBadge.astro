@@ -1,0 +1,5 @@
+---
+import { t, type Lang } from "../i18n/ui";
+const { kind, lang } = Astro.props as { kind: "final" | "estimated" | "projection" | "partial" | "unavailable"; lang: Lang };
+---
+<span class={`badge st-${kind}`}>{t(lang, `status.${kind}`)}</span>
