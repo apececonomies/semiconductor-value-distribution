@@ -1,0 +1,12 @@
+[
+ {"iso3":"TWN","slug":"taiwan","name":{"es":"Taiwán","en":"Taiwan"},"capital":{"es":"Taipéi","en":"Taipei"},"currency":"TWD","region":"east-asia","pilot":true,
+  "sourceNames":{"World Bank":"Taiwan, China","IMF":"Taiwan Province of China","ADB":"Taipei,China","APEC":"Chinese Taipei"}},
+ {"iso3":"JPN","slug":"japan","name":{"es":"Japón","en":"Japan"},"capital":{"es":"Tokio","en":"Tokyo"},"currency":"JPY","region":"east-asia","pilot":true},
+ {"iso3":"KOR","slug":"south-korea","name":{"es":"Corea del Sur","en":"South Korea"},"capital":{"es":"Seúl","en":"Seoul"},"currency":"KRW","region":"east-asia","pilot":false},
+ {"iso3":"CHN","slug":"china","name":{"es":"China","en":"China"},"capital":{"es":"Pekín","en":"Beijing"},"currency":"CNY","region":"east-asia","pilot":false},
+ {"iso3":"MYS","slug":"malaysia","name":{"es":"Malasia","en":"Malaysia"},"capital":{"es":"Kuala Lumpur","en":"Kuala Lumpur"},"currency":"MYR","region":"southeast-asia","pilot":false},
+ {"iso3":"SGP","slug":"singapore","name":{"es":"Singapur","en":"Singapore"},"capital":{"es":"Singapur","en":"Singapore"},"currency":"SGD","region":"southeast-asia","pilot":true},
+ {"iso3":"PHL","slug":"philippines","name":{"es":"Filipinas","en":"Philippines"},"capital":{"es":"Manila","en":"Manila"},"currency":"PHP","region":"southeast-asia","pilot":false},
+ {"iso3":"VNM","slug":"vietnam","name":{"es":"Vietnam","en":"Vietnam"},"capital":{"es":"Hanói","en":"Hanoi"},"currency":"VND","region":"southeast-asia","pilot":false},
+ {"iso3":"USA","slug":"united-states","name":{"es":"Estados Unidos","en":"United States"},"capital":{"es":"Washington D. C.","en":"Washington, D.C."},"currency":"USD","region":"north-america","pilot":false}
+]

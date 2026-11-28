@@ -1,0 +1,6 @@
+[
+ {"id":"worldbank_wdi","name":{"es":"Banco Mundial, Indicadores del Desarrollo Mundial","en":"World Bank, World Development Indicators"},"publisher":"World Bank","url":"https://datatopics.worldbank.org/world-development-indicators/","license":"CC BY 4.0"},
+ {"id":"imf_weo","name":{"es":"FMI, Perspectivas de la Economía Mundial (DataMapper)","en":"IMF, World Economic Outlook (DataMapper)"},"publisher":"International Monetary Fund","url":"https://www.imf.org/external/datamapper","license":"See IMF terms of use (to be confirmed)"},
+ {"id":"tw_mof_customs","name":{"es":"Taiwán, Ministerio de Finanzas, Administración de Aduanas","en":"Taiwan Ministry of Finance, Customs Administration"},"publisher":"Ministry of Finance, Taiwan","url":null,"license":"To be confirmed"},
+ {"id":"tsmc_ir","name":{"es":"TSMC, relaciones con inversionistas","en":"TSMC, Investor Relations"},"publisher":"TSMC","url":"https://investor.tsmc.com","license":"Company disclosure; check reuse terms"}
+]

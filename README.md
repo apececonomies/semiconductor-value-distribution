@@ -15,3 +15,6 @@ Etapa 1: fundaciones. Sin datos reales todavía.
 - `src/components/`, `src/layouts/`: piezas visuales
 - `src/i18n/ui.ts`: textos de la interfaz en español e inglés
 - `scripts/`: scripts de descarga de datos (Etapa 2)
+
+## Datos (Etapa 2)
+Ver `docs/DATA.md`. Comandos: `npm run data:update` y `npm run data:check` (Node 20 o superior, sin dependencias extra).
