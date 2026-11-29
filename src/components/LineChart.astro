@@ -1,0 +1,46 @@
+---
+import { fmt, axisScale, FROM } from "../lib/data";
+import { t, type Lang } from "../i18n/ui";
+const { title, pts, unit, lang, color, decimals = 1 } = Astro.props as { title: string; pts: { year: number; value: number; status: string }[]; unit: string; lang: Lang; color: string; decimals?: number };
+const W = 480, H = 210, L = 48, R = 14, T = 14, B = 28;
+const loc = lang === "es" ? "es-MX" : "en-US";
+const ok = pts.length >= 2;
+let cap = "", yt: { y: number; label: string }[] = [], xt: { x: number; label: number }[] = [], dFinal = "", dProj = "", dots: { x: number; y: number; proj: boolean }[] = [], aria = title;
+if (ok) {
+  const sc = axisScale(unit, Math.max(...pts.map((p) => Math.abs(p.value))), lang);
+  cap = sc.cap;
+  const vs = pts.map((p) => p.value / sc.div);
+  let lo = Math.min(...vs), hi = Math.max(...vs);
+  if (!unit.startsWith("percent")) lo = Math.min(0, lo);
+  if (lo === hi) { lo -= 1; hi += 1; }
+  const pad = (hi - lo) * 0.08;
+  if (unit.startsWith("percent") || lo < 0) lo -= pad;
+  hi += pad;
+  const x1 = Math.max(FROM + 1, ...pts.map((p) => p.year));
+  const X = (yr: number) => L + ((yr - FROM) / (x1 - FROM)) * (W - L - R);
+  const Y = (v: number) => T + ((hi - v) / (hi - lo)) * (H - T - B);
+  const fd = hi - lo > 20 ? 0 : hi - lo > 2 ? 1 : 2;
+  const nf = new Intl.NumberFormat(loc, { minimumFractionDigits: fd, maximumFractionDigits: fd });
+  yt = [lo, (lo + hi) / 2, hi].map((v) => ({ y: Y(v), label: nf.format(v) }));
+  for (let yr = FROM; yr <= x1; yr++) xt.push({ x: X(yr), label: yr });
+  dots = pts.map((p) => ({ x: X(p.year), y: Y(p.value / sc.div), proj: p.status === "projection" }));
+  const fin = dots.filter((p) => !p.proj), pr = dots.filter((p) => p.proj);
+  const path = (a: typeof dots) => a.map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
+  dFinal = fin.length > 1 ? path(fin) : "";
+  dProj = pr.length ? path(fin.length ? [fin[fin.length - 1], ...pr] : pr) : "";
+  const a = pts[0], b = pts[pts.length - 1];
+  aria = `${title}: ${a.year} ${fmt(a.value, unit, lang, decimals)}, ${b.year} ${fmt(b.value, unit, lang, decimals)}`;
+}
+---
+<figure class="chart">
+  <figcaption><strong>{title}</strong>{cap && <span> ({cap})</span>}</figcaption>
+  {ok ? (
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={aria}>
+      {yt.map((g) => <g><line x1={L} x2={W - R} y1={g.y} y2={g.y} class="gl" /><text x={L - 6} y={g.y + 4} text-anchor="end">{g.label}</text></g>)}
+      {xt.map((g) => <text x={g.x} y={H - 8} text-anchor="middle">{g.label}</text>)}
+      {dFinal && <path d={dFinal} fill="none" style={`stroke:${color}`} stroke-width="2.5" />}
+      {dProj && <path d={dProj} fill="none" style={`stroke:${color}`} stroke-width="2.5" stroke-dasharray="5 4" />}
+      {dots.map((p) => <circle cx={p.x} cy={p.y} r="3.5" stroke-width="2" style={`stroke:${color};fill:${p.proj ? "#fff" : color}`} />)}
+    </svg>
+  ) : <p class="muted">{t(lang, "chart.nodata")}</p>}
+</figure>

@@ -1,0 +1,3 @@
+- [ ] Solo cambié archivos de `src/content/overviews/`
+- [ ] Cada cifra tiene su fuente
+- [ ] El campo `status` está correcto (draft, in-review o approved)

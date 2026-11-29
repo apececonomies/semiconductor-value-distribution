@@ -1,3 +1,4 @@
+import { extra } from "./extra";
 export type Lang = "es" | "en";
 const ui: Record<Lang, Record<string, string>> = {
   es: {
@@ -41,4 +42,4 @@ const ui: Record<Lang, Record<string, string>> = {
     "guide.source": "Source note", "guide.chart": "Sample chart",
   },
 };
-export const t = (lang: Lang, key: string): string => ui[lang][key] ?? ui.es[key] ?? key;
+export const t = (lang: Lang, key: string): string => ui[lang][key] ?? extra[lang][key] ?? ui.es[key] ?? extra.es[key] ?? key;

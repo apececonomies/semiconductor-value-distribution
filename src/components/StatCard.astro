@@ -1,0 +1,18 @@
+---
+import StatusBadge from "./StatusBadge.astro";
+import EvidenceBadge from "./EvidenceBadge.astro";
+import { t, type Lang } from "../i18n/ui";
+import { fmt, sources } from "../lib/data";
+const { label, obs, unit, decimals, lang } = Astro.props as { label: string; obs?: any; unit: string; decimals: number; lang: Lang };
+---
+<div class="kpi">
+  <div class="kpi-l">{label}</div>
+  {obs ? (<>
+    <div class="kpi-v">{fmt(obs.value, unit, lang, decimals)}</div>
+    <div class="kpi-m">{obs.year} <StatusBadge kind={obs.status} lang={lang} /> <EvidenceBadge grade={obs.grade} lang={lang} /></div>
+    <p class="kpi-s">{sources[obs.source]?.name[lang] ?? obs.source}</p>
+  </>) : (<>
+    <div class="kpi-v kpi-na">{t(lang, "na.label")}</div>
+    <p class="kpi-s">{t(lang, "na.note")}</p>
+  </>)}
+</div>

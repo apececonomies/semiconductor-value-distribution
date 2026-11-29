@@ -1,0 +1,13 @@
+---
+import Base from "../layouts/Base.astro";
+import { countries } from "../lib/data";
+import { t, type Lang } from "../i18n/ui";
+import { u } from "../lib/url";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+const root = lang === "es" ? "/paises/" : "/en/countries/";
+---
+<Base lang={lang} alt={alt} title={t(lang, "countries.title")}>
+  <h1>{t(lang, "countries.title")}</h1>
+  <p class="lead">{t(lang, "countries.intro")}</p>
+  <ul class="cards">{countries.map((c) => <li style={`border-top-color:var(--c-${c.iso3.toLowerCase()})`}><a href={u(root + c.slug)}>{c.name[lang]}</a><span>{c.capital[lang]}. {t(lang, `region.${c.region}`)}</span></li>)}</ul>
+</Base>

@@ -36,3 +36,16 @@ main{padding-block:2.5rem 4rem}
 section.g{margin-top:2.5rem}
 .site-header :focus-visible{outline-color:#fff}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:10}
+.bar nav{margin-left:auto}.bar nav a,.lang{color:#fff;font-size:.9rem}
+.muted{color:var(--muted);font-size:.9rem}
+.facts{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;margin:0}.facts dt{font-size:.8rem;color:var(--muted)}.facts dd{margin:0;font-weight:600}
+.kpis,.charts{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.charts{grid-template-columns:repeat(auto-fit,minmax(20rem,1fr))}
+.kpi{border-top:1px solid var(--rule);padding-top:.6rem}.kpi-l{font-size:.85rem;color:var(--muted)}
+.kpi-v{font:600 1.6rem/1.2 var(--head);margin:.2rem 0}.kpi-na{color:var(--muted);font-size:1.1rem}
+.kpi-m{font-size:.85rem}.kpi-s{font-size:.78rem;color:var(--muted);margin:.3rem 0 0}
+.chart{margin:0}.chart figcaption{font-size:.9rem;margin-bottom:.3rem}.chart svg{width:100%;height:auto}
+.chart text{fill:var(--muted);font:11px var(--sans)}.chart .gl{stroke:var(--rule)}
+.cards{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
+.cards li{border-top:4px solid var(--rule);padding-top:.6rem}.cards a{font:600 1.2rem var(--head);display:block}.cards span{font-size:.85rem;color:var(--muted)}
+.prose{max-width:68ch}

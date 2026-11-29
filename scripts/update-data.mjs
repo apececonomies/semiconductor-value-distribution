@@ -6,7 +6,7 @@ const writeJson = (p, d) => writeFile(new URL(p, root), JSON.stringify(d, null, 
 const countries = await readJson("countries.json");
 const { indicators } = await readJson("indicators/registry.json");
 const now = new Date().toISOString();
-const ctx = { from: 2000, to: new Date().getFullYear() };
+const ctx = { from: 2020, to: new Date().getFullYear() };
 const iso = countries.map((c) => c.iso3);
 const log = { run_at: now, sources_ok: 0, sources_failed: 0, errors: [] };
 for (const ind of indicators) {

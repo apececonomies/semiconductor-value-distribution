@@ -1,0 +1,35 @@
+---
+import Base from "../layouts/Base.astro";
+import StatCard from "./StatCard.astro";
+import LineChart from "./LineChart.astro";
+import { t, type Lang } from "../i18n/ui";
+import { countries, indicators, sources, series, latest } from "../lib/data";
+const { lang, iso3, alt } = Astro.props as { lang: Lang; iso3: string; alt: string };
+const c = countries.find((x) => x.iso3 === iso3)!;
+const inds = indicators.filter((i) => i.lens === "country");
+const color = `var(--c-${iso3.toLowerCase()})`;
+const used = new Set<string>(); let retrieved = "";
+for (const i of inds) for (const o of series(i.id, iso3)) { used.add(o.source); if ((o.retrieved_at ?? "") > retrieved) retrieved = o.retrieved_at ?? ""; }
+const mods = import.meta.glob("../content/overviews/*.md", { eager: true }) as Record<string, any>;
+const ov = mods[`../content/overviews/${c.slug}.${lang}.md`];
+const Ov = ov?.frontmatter?.status === "approved" ? ov.Content : null;
+const names = (c as any).sourceNames as Record<string, string> | undefined;
+---
+<Base lang={lang} alt={alt} title={c.name[lang]}>
+  <h1>{c.name[lang]}</h1>
+  <dl class="facts">
+    <div><dt>{t(lang, "facts.capital")}</dt><dd>{c.capital[lang]}</dd></div>
+    <div><dt>{t(lang, "facts.currency")}</dt><dd>{c.currency}</dd></div>
+    <div><dt>{t(lang, "facts.region")}</dt><dd>{t(lang, `region.${c.region}`)}</dd></div>
+  </dl>
+  <section class="g"><h2>{t(lang, "profile.kpis")}</h2>
+    <div class="kpis">{inds.map((i) => <StatCard lang={lang} label={i.name[lang]} unit={i.unit} decimals={i.decimals} obs={latest(i.id, iso3)} />)}</div></section>
+  <section class="g"><h2>{t(lang, "profile.trends")}</h2><p class="muted">{t(lang, "chart.proj")}</p>
+    <div class="charts">{inds.filter((i) => i.id !== "population").map((i) => <LineChart lang={lang} title={i.name[lang]} unit={i.unit} decimals={i.decimals} color={color} pts={series(i.id, iso3)} />)}</div></section>
+  <section class="g"><h2>{t(lang, "profile.overview")}</h2>
+    {Ov ? <div class="prose"><Ov /></div> : <p class="status">{t(lang, "overview.pending")}</p>}</section>
+  {names && <section class="g"><h2>{t(lang, "profile.names")}</h2><ul>{Object.entries(names).map(([k, v]) => <li>{k}: {v}</li>)}</ul></section>}
+  <section class="g"><h2>{t(lang, "profile.sources")}</h2>
+    <ul>{[...used].map((id) => <li>{sources[id]?.url ? <a href={sources[id].url} rel="noopener">{sources[id].name[lang]}</a> : (sources[id]?.name[lang] ?? id)}</li>)}</ul>
+    {retrieved && <p class="source">{t(lang, "profile.retrieved")} {retrieved.slice(0, 10)}.</p>}</section>
+</Base>
