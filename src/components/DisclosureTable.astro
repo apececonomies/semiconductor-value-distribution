@@ -1,0 +1,13 @@
+---
+import EvidenceBadge from "./EvidenceBadge.astro";
+import { t, type Lang } from "../i18n/ui";
+import { sources } from "../lib/data";
+const { lang, columns, rows } = Astro.props as { lang: Lang; columns: string[]; rows: any[] };
+const loc = lang === "es" ? "es-MX" : "en-US";
+const f = (v: any, fmt: string) => v === null || v === undefined ? "—" : typeof v === "string" ? v : new Intl.NumberFormat(loc, { maximumFractionDigits: 2 }).format(v) + (fmt === "pct" ? (lang === "es" ? " %" : "%") : "");
+---
+<div class="scroll"><table>
+  <thead><tr><th></th><th>{t(lang, "col.unit")}</th>{columns.map((c) => <th>{c}</th>)}<th>{t(lang, "col.grade")}</th><th>{t(lang, "col.source")}</th><th>{t(lang, "col.note")}</th></tr></thead>
+  <tbody>{rows.map((r) => <tr><td>{r.label[lang]}</td><td class="muted">{r.unit[lang]}</td>{columns.map((c) => <td>{f(r.vals?.[c], r.fmt)}</td>)}
+    <td><EvidenceBadge grade={r.grade} lang={lang} /></td><td><a href={r.source_url} rel="noopener">{sources[r.source]?.name[lang] ?? r.source}</a></td><td class="muted">{r.note?.[lang]}</td></tr>)}</tbody>
+</table></div>

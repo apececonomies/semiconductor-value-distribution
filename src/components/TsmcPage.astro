@@ -6,6 +6,8 @@ import StatusBadge from "./StatusBadge.astro";
 import EvidenceBadge from "./EvidenceBadge.astro";
 import { t, type Lang } from "../i18n/ui";
 import { tsmcText } from "../i18n/tsmc";
+import disc from "../data/company/disclosures.json";
+import DisclosureTable from "./DisclosureTable.astro";
 import geo from "../data/company/revenue_geography.json";
 import { countries, series, sources, fmt, FROM, TO } from "../lib/data";
 const { lang, alt } = Astro.props as { lang: Lang; alt: string };
@@ -33,6 +35,11 @@ const final = series("tsmc_revenue_usd", "TWN").filter((o) => o.status === "fina
     <div class="scroll"><table><thead><tr><th>{t(lang, "geo.period")}</th>{["NA", "CN", "AP", "JP", "EMEA"].map((k) => <th>{t(lang, `geo.${k}`)}</th>)}<th>{t(lang, "col.grade")}</th><th>{t(lang, "col.source")}</th><th>{t(lang, "col.note")}</th></tr></thead>
     <tbody>{geo.map((r) => <tr><td>{r.label[lang]}</td>{["NA", "CN", "AP", "JP", "EMEA"].map((k) => <td>{(r.shares as any)[k]} %</td>)}<td><EvidenceBadge grade={r.grade as any} lang={lang} /></td>
       <td><a href={r.source_url} rel="noopener">{sources[r.source]?.name[lang]}</a></td><td class="muted">{r.note}</td></tr>)}</tbody></table></div></section>
+  <section class="g"><h2>{x.emp}</h2><p>{x.empNote}</p><DisclosureTable lang={lang} columns={disc.employment.columns} rows={disc.employment.rows} /></section>
+  <section class="g"><h2>{x.profit}</h2><p>{x.profitNote}</p><DisclosureTable lang={lang} columns={disc.profit.columns} rows={disc.profit.rows} /></section>
+  <section class="g"><h2>{x.support}</h2><p>{x.supportNote}</p><DisclosureTable lang={lang} columns={disc.support.columns} rows={disc.support.rows} />
+    <h3>{x.commit}</h3><ul>{disc.support.commitments.map((c) => <li>{c.text[lang]} {c.grade && <EvidenceBadge grade={c.grade as any} lang={lang} />} {c.source_url && <a href={c.source_url} rel="noopener">{sources[c.source]?.name[lang]}</a>}</li>)}</ul>
+    <h3>{x.subs}</h3><p class="muted">{x.subsNote}</p><DisclosureTable lang={lang} columns={disc.subsidiaries.columns} rows={disc.subsidiaries.rows} /></section>
   <section class="g"><h2>{x.industry}</h2><p>{x.industryNote}</p>
     <CompareApp lang={lang} fixed="semi_exports_ic_usd" ids={["semi_exports_ic_usd"]} defaults={countries.filter((c) => c.iso3 !== "TWN").map((c) => c.iso3)} />
     <p class="status">{x.taiwan}</p></section>

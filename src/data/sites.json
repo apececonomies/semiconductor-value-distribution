@@ -107,10 +107,10 @@
   "lon": 130.83,
   "inScope": true,
   "source": "tsmc_corp",
-  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf",
   "note": {
-   "es": "Posición aproximada a nivel de ciudad.",
-   "en": "Position approximate, at city level."
+   "es": "Primera instalación en producción en volumen desde finales de 2024; segunda en construcción desde 2025. Posición aproximada.",
+   "en": "First facility in volume production since late 2024; second under construction since 2025. Position approximate."
   }
  },
  {
@@ -126,10 +126,10 @@
   "lon": -112.1,
   "inScope": true,
   "source": "tsmc_corp",
-  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf",
   "note": {
-   "es": "Posición aproximada a nivel de ciudad.",
-   "en": "Position approximate, at city level."
+   "es": "Primera instalación en producción en volumen desde el 4.º trimestre de 2024; segunda construida; tercera en construcción desde 2025. Posición aproximada.",
+   "en": "First facility in volume production since Q4 2024; second built; third under construction since 2025. Position approximate."
   }
  },
  {

@@ -1,0 +1,367 @@
+{
+ "employment": {
+  "columns": [
+   "2025"
+  ],
+  "rows": [
+   {
+    "label": {
+     "es": "Empleados en el mundo, a fin de año",
+     "en": "Employees worldwide, at year end"
+    },
+    "unit": {
+     "es": "personas",
+     "en": "people"
+    },
+    "vals": {
+     "2025": "Más de 90,000"
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf",
+    "note": {
+     "es": "Total de la empresa y sus subsidiarias. No hay desglose verificado por economía.",
+     "en": "Company and subsidiaries total. No verified split by economy."
+    }
+   }
+  ]
+ },
+ "profit": {
+  "columns": [
+   "2024",
+   "2025"
+  ],
+  "rows": [
+   {
+    "label": {
+     "es": "Ingresos netos",
+     "en": "Net revenue"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": 2894.3,
+     "2025": 3809.1
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "",
+     "en": ""
+    }
+   },
+   {
+    "label": {
+     "es": "Utilidad antes de impuestos",
+     "en": "Income before income tax"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": 1405.8,
+     "2025": 2041.7
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "",
+     "en": ""
+    }
+   },
+   {
+    "label": {
+     "es": "Gasto por impuesto sobre la renta",
+     "en": "Income tax expense"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": 233.4,
+     "2025": 326.3
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "Total consolidado mundial.",
+     "en": "Global consolidated total."
+    }
+   },
+   {
+    "label": {
+     "es": "Tasa efectiva de impuestos",
+     "en": "Effective tax rate"
+    },
+    "unit": {
+     "es": "%",
+     "en": "%"
+    },
+    "vals": {
+     "2024": 16.6,
+     "2025": 16.0
+    },
+    "fmt": "pct",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "Calculado por este sitio a partir de las cifras de TSMC.",
+     "en": "Calculated by this wiki from TSMC figures."
+    }
+   },
+   {
+    "label": {
+     "es": "Utilidad neta atribuible a accionistas",
+     "en": "Net income attributable to shareholders"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": 1173.3,
+     "2025": 1717.9
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "",
+     "en": ""
+    }
+   },
+   {
+    "label": {
+     "es": "Impuestos pagados (flujo de efectivo)",
+     "en": "Income taxes paid (cash flow)"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": null,
+     "2025": 267.6
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "",
+     "en": ""
+    }
+   },
+   {
+    "label": {
+     "es": "Dividendos en efectivo pagados",
+     "en": "Cash dividends paid"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": null,
+     "2025": 466.8
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "No se divulga aquí en qué economías residen los accionistas.",
+     "en": "This summary does not show which economies shareholders live in."
+    }
+   },
+   {
+    "label": {
+     "es": "Gastos de investigación y desarrollo",
+     "en": "Research and development expenses"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": 204.2,
+     "2025": 246.4
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_ir",
+    "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+    "note": {
+     "es": "Total mundial; no indica dónde se realiza.",
+     "en": "Global total; does not show where it is carried out."
+    }
+   }
+  ]
+ },
+ "support": {
+  "columns": [
+   "H1 2024",
+   "H1 2025",
+   "2024",
+   "2025"
+  ],
+  "rows": [
+   {
+    "label": {
+     "es": "Subsidios recibidos por filiales (EE. UU., Alemania, Japón y China, agregados), primer semestre",
+     "en": "Grants received by subsidiaries (US, Germany, Japan and China, combined), first half"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "H1 2024": 8.0,
+     "H1 2025": 67.1
+    },
+    "fmt": "num",
+    "grade": "B",
+    "source": "tsmc_corp",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm",
+    "note": {
+     "es": "Estados financieros presentados ante la SEC.",
+     "en": "Financial statements filed with the SEC."
+    }
+   },
+   {
+    "label": {
+     "es": "Subsidios recibidos por filiales, año completo",
+     "en": "Grants received by subsidiaries, full year"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2024": 75.2,
+     "2025": 76.3
+    },
+    "fmt": "num",
+    "grade": "D",
+    "source": "press_secondary",
+    "source_url": "https://www.taiwannews.com.tw/zh/news/6310741",
+    "note": {
+     "es": "Reportado por prensa citando los estados financieros de TSMC. Verificar antes de citar.",
+     "en": "Reported by press quoting TSMC financial statements. Verify before citing."
+    }
+   }
+  ],
+  "commitments": [
+   {
+    "text": {
+     "es": "Acuerdo con el Departamento de Comercio de EE. UU. (noviembre de 2024, ley CHIPS): subsidio de hasta US$6,600 millones para TSMC Arizona, ligado al calendario de construcción y a condiciones.",
+     "en": "Agreement with the US Department of Commerce (November 2024, CHIPS Act): subsidy of up to US$6.6 billion for TSMC Arizona, tied to the construction schedule and conditions."
+    },
+    "grade": "B",
+    "source": "tsmc_corp",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+   },
+   {
+    "text": {
+     "es": "TSMC Arizona puede solicitar un apoyo del 25 % de ciertas inversiones elegibles.",
+     "en": "TSMC Arizona may apply for a grant of 25% of certain qualifying investments."
+    },
+    "grade": "B",
+    "source": "tsmc_corp",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+   },
+   {
+    "text": {
+     "es": "Montos anunciados por Japón y Alemania: sin verificar al publicar.",
+     "en": "Amounts announced by Japan and Germany: not verified at publication."
+    },
+    "grade": null,
+    "source": null,
+    "source_url": null
+   }
+  ]
+ },
+ "subsidiaries": {
+  "columns": [
+   "2025"
+  ],
+  "rows": [
+   {
+    "label": {
+     "es": "TSMC Arizona: resultado del año",
+     "en": "TSMC Arizona: result for the year"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2025": 16.14
+    },
+    "fmt": "num",
+    "grade": "D",
+    "source": "press_secondary",
+    "source_url": "https://www.taiwannews.com.tw/zh/news/6310741",
+    "note": {
+     "es": "Reportado por prensa (CNA) a partir de los estados financieros. Verificar.",
+     "en": "Reported by press (CNA) from the financial statements. Verify."
+    }
+   },
+   {
+    "label": {
+     "es": "JASM (Japón): resultado del año",
+     "en": "JASM (Japan): result for the year"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2025": -9.77
+    },
+    "fmt": "num",
+    "grade": "D",
+    "source": "press_secondary",
+    "source_url": "https://www.taiwannews.com.tw/zh/news/6310741",
+    "note": {
+     "es": "Ídem.",
+     "en": "Same."
+    }
+   },
+   {
+    "label": {
+     "es": "ESMC (Alemania): resultado del año",
+     "en": "ESMC (Germany): result for the year"
+    },
+    "unit": {
+     "es": "NT$ miles de millones",
+     "en": "NT$ billion"
+    },
+    "vals": {
+     "2025": -0.69
+    },
+    "fmt": "num",
+    "grade": "D",
+    "source": "press_secondary",
+    "source_url": "https://www.taiwannews.com.tw/zh/news/6310741",
+    "note": {
+     "es": "Ídem. Fuera de las nueve economías.",
+     "en": "Same. Outside the nine economies."
+    }
+   }
+  ]
+ }
+}

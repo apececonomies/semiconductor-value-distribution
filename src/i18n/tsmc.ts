@@ -1,8 +1,12 @@
 import type { Lang } from "./ui";
 type Limit = { name: string; why: string; plan: string };
-export const tsmcText: Record<Lang, { title: string; intro: string[]; rules: string; company: string; companyNote: string; revenue: string; capex: string; industry: string; industryNote: string; taiwan: string; limits: string; limitsIntro: string; items: Limit[] }> = {
+export const tsmcText: Record<Lang, any> = {
   es: {
-    title: "Capa TSMC",
+    title: "Cadena TSMC",
+    emp: "Empleo", empNote: "Solo está disponible el total mundial de la empresa. No encontramos un desglose verificado por economía, así que no podemos decir cuánto empleo corresponde a cada una.",
+    profit: "Utilidades e impuestos de la empresa", profitNote: "Cifras consolidadas globales en miles de millones de dólares taiwaneses (NT$), tomadas de los estados financieros auditados de TSMC. Los impuestos son el total mundial: no equivalen a ingresos fiscales por economía.",
+    support: "Apoyos públicos", supportNote: "Montos que las filiales de TSMC en Estados Unidos, Alemania, Japón y China recibieron de sus gobiernos, agregados: la fuente no los separa por gobierno. No se pueden comparar con lo que cada economía recauda de TSMC, así que no calculamos un retorno público.",
+    commit: "Techos y condiciones anunciados", subs: "Resultados 2025 de filiales en el extranjero", subsNote: "Resultados de cada filial; no miden por sí solos lo que retiene cada economía.",
     intro: ["Esta capa separa tres lentes que no deben mezclarse: lo que TSMC divulga como empresa, lo que miden las estadísticas oficiales de una industria, y lo que anuncian los gobiernos.", "Cada cifra muestra su estado (final, estimado, proyección, año parcial) y su grado de evidencia, de A (estadística oficial) a E (inferencia editorial). Si no hay un dato verificado, se dice y no se estima."],
     rules: "Los datos de industria nunca se atribuyen a TSMC, y las cifras de TSMC son totales globales de la empresa, no del PIB de Taiwán.",
     company: "Empresa: TSMC",
@@ -14,14 +18,18 @@ export const tsmcText: Record<Lang, { title: string; intro: string[]; rules: str
     limits: "Lo que todavía no podemos medir", limitsIntro: "Estas preguntas siguen abiertas. No publicamos cifras donde no hay una fuente confiable.",
     items: [
       { name: "Valor agregado doméstico", why: "Requiere tablas insumo-producto por industria, no por empresa.", plan: "OECD TiVA y tablas del BAD, etapa siguiente." },
-      { name: "Incentivos públicos y retorno", why: "Los montos son anuncios de gobiernos y suelen no compararse con ingresos fiscales reales.", plan: "Compilar anuncios oficiales con grado C." },
-      { name: "Salarios, empleo y calidad del empleo", why: "Las estadísticas nacionales no separan a TSMC y sus proveedores.", plan: "Informes de sostenibilidad de TSMC y estadísticas laborales." },
-      { name: "Impuestos pagados", why: "El impuesto corporativo de TSMC es global; no equivale a ingresos fiscales por economía.", plan: "Estados financieros de TSMC, con aclaraciones." },
+      { name: "Incentivos públicos y retorno", why: "Los montos son anuncios de gobiernos y suelen no compararse con ingresos fiscales reales.", plan: "Subsidios recibidos disponibles, agregados; techos de Japón y Alemania sin verificar." },
+      { name: "Salarios, empleo y calidad del empleo", why: "Las estadísticas nacionales no separan a TSMC y sus proveedores.", plan: "Total mundial de empleados disponible; desglose por economía pendiente." },
+      { name: "Impuestos pagados", why: "El impuesto corporativo de TSMC es global; no equivale a ingresos fiscales por economía.", plan: "Gasto global de impuestos disponible; sin desglose por jurisdicción verificado." },
       { name: "Proveedores locales y transferencia tecnológica", why: "Es evidencia cualitativa, sin series comparables.", plan: "Estudios de caso con grado E claramente marcado." },
     ],
   },
   en: {
-    title: "TSMC layer",
+    title: "TSMC Supply Chain",
+    emp: "Employment", empNote: "Only the company-wide total is available. We found no verified split by economy, so we cannot say how much employment belongs to each.",
+    profit: "Company profits and taxes", profitNote: "Global consolidated figures in NT$ billions, taken from TSMC's audited financial statements. Taxes are the worldwide total: they do not equal tax revenue per economy.",
+    support: "Public support", supportNote: "Amounts TSMC's subsidiaries in the United States, Germany, Japan and China received from their governments, combined: the source does not split them by government. They cannot be matched against what each economy collects from TSMC, so we do not compute a public return.",
+    commit: "Announced ceilings and conditions", subs: "2025 results of overseas subsidiaries", subsNote: "Results of each subsidiary; on their own they do not measure what each economy retains.",
     intro: ["This layer keeps three lenses apart: what TSMC discloses as a company, what official statistics measure for an industry, and what governments announce.", "Every figure shows its status (final, estimated, projection, partial year) and an evidence grade from A (official statistics) to E (editorial inference). Where there is no verified figure, we say so and do not estimate."],
     rules: "Industry data is never attributed to TSMC, and TSMC figures are global company totals, not Taiwan’s GDP.",
     company: "Company: TSMC",
@@ -33,9 +41,9 @@ export const tsmcText: Record<Lang, { title: string; intro: string[]; rules: str
     limits: "What we cannot measure yet", limitsIntro: "These questions remain open. We do not publish figures where there is no reliable source.",
     items: [
       { name: "Domestic value added", why: "Needs input-output tables by industry, not by company.", plan: "OECD TiVA and ADB tables, next stage." },
-      { name: "Public incentives and returns", why: "Amounts are government announcements and are rarely matched to actual tax revenue.", plan: "Compile official announcements as grade C." },
-      { name: "Wages, employment and job quality", why: "National statistics do not separate TSMC and its suppliers.", plan: "TSMC sustainability reports and labor statistics." },
-      { name: "Taxes paid", why: "TSMC’s corporate tax is global; it does not equal tax revenue per economy.", plan: "TSMC financial statements, with caveats." },
+      { name: "Public incentives and returns", why: "Amounts are government announcements and are rarely matched to actual tax revenue.", plan: "Grants received are available, combined; Japan and Germany ceilings unverified." },
+      { name: "Wages, employment and job quality", why: "National statistics do not separate TSMC and its suppliers.", plan: "Worldwide headcount available; split by economy pending." },
+      { name: "Taxes paid", why: "TSMC’s corporate tax is global; it does not equal tax revenue per economy.", plan: "Global tax expense available; no verified split by jurisdiction." },
       { name: "Local suppliers and technology transfer", why: "This is qualitative evidence without comparable series.", plan: "Case studies clearly marked grade E." },
     ],
   },

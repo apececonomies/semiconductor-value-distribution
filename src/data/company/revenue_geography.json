@@ -54,10 +54,10 @@
    "EMEA": 3
   },
   "status": "final",
-  "grade": "D",
-  "source": "press_secondary",
-  "source_url": "https://telecomlead.com/semiconductor/tsmc-delivers-record-2025-revenue-and-profit-as-ai-chip-demand-fuels-growth-us-expansion-accelerates-124150",
-  "note": "Reported by a press summary of TSMC results. Verify against TSMC's 4Q25 management report before citing."
+  "grade": "B",
+  "source": "tsmc_ir",
+  "source_url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf",
+  "note": "Calculated mainly by the country where customer companies are headquartered, as stated in TSMC's 2025 annual report. Asia Pacific excludes China and Japan."
  },
  {
   "id": "4Q25",
