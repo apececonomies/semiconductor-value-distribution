@@ -14,7 +14,7 @@ const payload = {
   })),
   labels: {
     none: t(lang, "cmp.none"), proj: t(lang, "chart.proj"), na: t(lang, "na.label"), economy: t(lang, "col.economy"), value: t(lang, "col.value"),
-    year: t(lang, "col.year"), status: t(lang, "col.status"), ...Object.fromEntries(statuses.map((s) => [s, t(lang, `status.${s}`)])),
+    year: t(lang, "col.year"), zoom: t(lang, "chart.zoom"), indexNote: t(lang, "cmp.index.note"), indexCap: t(lang, "cmp.index.cap"), skipped: t(lang, "cmp.index.skipped"), status: t(lang, "col.status"), ...Object.fromEntries(statuses.map((s) => [s, t(lang, `status.${s}`)])),
   },
 };
 ---
@@ -24,6 +24,9 @@ const payload = {
   <fieldset class="cx"><legend>{t(lang, "cmp.economies")}</legend>
     {countries.map((c) => <label><input type="checkbox" data-c={c.iso3} checked={defaults.includes(c.iso3)} /><i class="sw-dot" style={`background:${color(c.iso3)}`}></i>{c.name[lang]}</label>)}
   </fieldset>
+  <fieldset class="cx" data-modebox hidden><legend>{t(lang, "cmp.mode")}</legend>
+    <label><input type="radio" name="mode" data-mode value="index" checked />{t(lang, "cmp.mode.index")}</label>
+    <label><input type="radio" name="mode" data-mode value="values" />{t(lang, "cmp.mode.values")}</label></fieldset>
   <div data-chart></div>
   {table && <div data-table aria-live="polite"></div>}
   <script is:inline type="application/json" id="svd-data" set:html={JSON.stringify(payload).replace(/</g, "\\u003c")}></script>

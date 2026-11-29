@@ -5,17 +5,17 @@ const { title, pts, unit, lang, color, decimals = 1 } = Astro.props as { title: 
 const W = 480, H = 210, L = 48, R = 14, T = 14, B = 28;
 const loc = lang === "es" ? "es-MX" : "en-US";
 const ok = pts.length >= 2;
+let zeroless = false;
 let cap = "", yt: { y: number; label: string }[] = [], xt: { x: number; label: number }[] = [], dFinal = "", dProj = "", dots: { x: number; y: number; proj: boolean }[] = [], aria = title;
 if (ok) {
   const sc = axisScale(unit, Math.max(...pts.map((p) => Math.abs(p.value))), lang);
   cap = sc.cap;
   const vs = pts.map((p) => p.value / sc.div);
   let lo = Math.min(...vs), hi = Math.max(...vs);
-  if (!unit.startsWith("percent")) lo = Math.min(0, lo);
   if (lo === hi) { lo -= 1; hi += 1; }
-  const pad = (hi - lo) * 0.08;
-  if (unit.startsWith("percent") || lo < 0) lo -= pad;
-  hi += pad;
+  const pad = (hi - lo) * 0.12;
+  lo -= pad; hi += pad;
+  zeroless = lo > 0 || hi < 0;
   const x1 = Math.max(FROM + 1, ...pts.map((p) => p.year));
   const X = (yr: number) => L + ((yr - FROM) / (x1 - FROM)) * (W - L - R);
   const Y = (v: number) => T + ((hi - v) / (hi - lo)) * (H - T - B);
@@ -43,4 +43,5 @@ if (ok) {
       {dots.map((p) => <circle cx={p.x} cy={p.y} r="3.5" stroke-width="2" style={`stroke:${color};fill:${p.proj ? "#fff" : color}`} />)}
     </svg>
   ) : <p class="muted">{t(lang, "chart.nodata")}</p>}
+  {ok && zeroless && <p class="muted">{t(lang, "chart.zoom")}</p>}
 </figure>
