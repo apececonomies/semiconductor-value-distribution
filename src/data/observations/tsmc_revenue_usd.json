@@ -1,10 +1,10 @@
 {
  "indicator": "tsmc_revenue_usd",
- "updated": "2026-11-29T08:09:11.622Z",
+ "updated": "2026-11-29T17:16:12.846Z",
  "observations": [
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2020,
    "value": 45510000000,
@@ -16,7 +16,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2021,
    "value": 56820000000,
@@ -28,7 +28,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2022,
    "value": 75880000000,
@@ -40,7 +40,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2023,
    "value": 69300000000,
@@ -52,7 +52,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2024,
    "value": 90080000000,
@@ -64,19 +64,19 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2025,
-   "value": 122000000000,
+   "value": 122424000000,
    "status": "final",
    "source": "tsmc_ir",
-   "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC%204Q25%20Transcript.pdf",
-   "note": "Rounded to US22 billion as stated in the 4Q25 earnings call transcript; the exact figure is pending from the 4Q25 management report",
+   "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+   "note": "Net revenue of US$122,424 million as stated in TSMC's consolidated condensed statements (NT$ translated at a weighted average of 31.114 per US$)",
    "provider": "manual"
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-29T08:09:11.622Z",
+   "retrieved_at": "2026-11-29T17:16:12.846Z",
    "country": "TWN",
    "year": 2026,
    "value": 122820000000,
