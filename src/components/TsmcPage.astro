@@ -6,6 +6,7 @@ import StatusBadge from "./StatusBadge.astro";
 import EvidenceBadge from "./EvidenceBadge.astro";
 import { t, type Lang } from "../i18n/ui";
 import { tsmcText } from "../i18n/tsmc";
+import geo from "../data/company/revenue_geography.json";
 import { countries, series, sources, fmt, FROM, TO } from "../lib/data";
 const { lang, alt } = Astro.props as { lang: Lang; alt: string };
 const x = tsmcText[lang];
@@ -28,6 +29,10 @@ const final = series("tsmc_revenue_usd", "TWN").filter((o) => o.status === "fina
           : [<tr><td>{y}</td><td colspan="5" class="muted">{t(lang, "tsmc.unverified")}</td></tr>];
       })}</tbody></table></div></div>)}
   </section>
+  <section class="g"><h2>{t(lang, "geo.title")}</h2><p>{t(lang, "geo.note")}</p>
+    <div class="scroll"><table><thead><tr><th>{t(lang, "geo.period")}</th>{["NA", "CN", "AP", "JP", "EMEA"].map((k) => <th>{t(lang, `geo.${k}`)}</th>)}<th>{t(lang, "col.grade")}</th><th>{t(lang, "col.source")}</th><th>{t(lang, "col.note")}</th></tr></thead>
+    <tbody>{geo.map((r) => <tr><td>{r.label[lang]}</td>{["NA", "CN", "AP", "JP", "EMEA"].map((k) => <td>{(r.shares as any)[k]} %</td>)}<td><EvidenceBadge grade={r.grade as any} lang={lang} /></td>
+      <td><a href={r.source_url} rel="noopener">{sources[r.source]?.name[lang]}</a></td><td class="muted">{r.note}</td></tr>)}</tbody></table></div></section>
   <section class="g"><h2>{x.industry}</h2><p>{x.industryNote}</p>
     <CompareApp lang={lang} fixed="semi_exports_ic_usd" ids={["semi_exports_ic_usd"]} defaults={countries.filter((c) => c.iso3 !== "TWN").map((c) => c.iso3)} />
     <p class="status">{x.taiwan}</p></section>

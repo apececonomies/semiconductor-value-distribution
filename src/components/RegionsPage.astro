@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import { t, type Lang } from "../i18n/ui";
+import { countries, indicators, latest, fmt } from "../lib/data";
+import { u } from "../lib/url";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+const root = lang === "es" ? "/paises/" : "/en/countries/";
+const cmp = lang === "es" ? "/comparar" : "/en/compare";
+const cols = ["gdp_usd", "gdp_growth", "inflation", "unemployment"].map((id) => indicators.find((i) => i.id === id)!);
+const regions = ["east-asia", "southeast-asia", "north-america"];
+---
+<Base lang={lang} alt={alt} title={t(lang, "regions.title")}>
+  <h1>{t(lang, "regions.title")}</h1>
+  <p class="lead">{t(lang, "regions.intro")}</p>
+  {regions.map((r) => { const list = countries.filter((c) => c.region === r); return <section class="g"><h2>{t(lang, `region.${r}`)}</h2>
+    <div class="scroll"><table><thead><tr><th>{t(lang, "col.economy")}</th>{cols.map((c) => <th>{c.name[lang]}</th>)}</tr></thead>
+      <tbody>{list.map((c) => <tr><td><a href={u(root + c.slug)}>{c.name[lang]}</a></td>{cols.map((i) => { const o = latest(i.id, c.iso3); return <td>{o ? <>{fmt(o.value, i.unit, lang, i.decimals)} <span class="muted">{o.year}</span></> : <span class="muted">{t(lang, "na.label")}</span>}</td>; })}</tr>)}</tbody></table></div>
+    <p><a href={`${u(cmp)}?c=${list.map((c) => c.iso3).join(",")}`}>{t(lang, "regions.compare")}</a></p></section>; })}
+</Base>

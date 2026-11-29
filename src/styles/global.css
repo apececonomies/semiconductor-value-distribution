@@ -60,3 +60,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 table{border-collapse:collapse;width:100%;max-width:44rem;font-size:.9rem}
 th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--rule)}th{font-weight:600;color:var(--muted);font-size:.8rem}
 .scroll{overflow-x:auto}.scroll table{min-width:44rem}
+.map{margin:1rem 0 2rem}.map>svg{width:100%;height:auto;display:block}
+.m-base{fill:#E4E9EF;stroke:#fff;stroke-width:.4}.m-hl{fill:var(--accent);stroke:#fff;stroke-width:.5}a:hover .m-hl{fill:var(--accent-deep)}
+.m-op{fill:var(--ink);stroke:#fff;stroke-width:1.5}.m-co{fill:#fff;stroke:var(--ink);stroke-width:1.5;stroke-dasharray:2 1.5}
+.m-of{fill:#fff;stroke:var(--ink);stroke-width:1.5}.m-out{fill:#fff;stroke:var(--muted);stroke-width:1.2;opacity:.7}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:0;margin:.5rem 0;font-size:.85rem}.legend li{display:inline-flex;align-items:center;gap:.4rem}
+.map details{margin-top:.5rem}.map summary{cursor:pointer;color:var(--accent-deep)}

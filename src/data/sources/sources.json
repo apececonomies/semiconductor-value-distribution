@@ -58,5 +58,15 @@
   "publisher": "Various",
   "url": null,
   "license": "Not applicable"
+ },
+ {
+  "id": "tsmc_corp",
+  "name": {
+   "es": "TSMC, sitio corporativo y Formulario 20-F",
+   "en": "TSMC corporate site and Form 20-F"
+  },
+  "publisher": "TSMC",
+  "url": "https://www.tsmc.com/english/aboutTSMC/index.htm",
+  "license": "Company disclosure; check reuse terms"
  }
 ]

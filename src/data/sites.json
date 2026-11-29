@@ -1,0 +1,192 @@
+[
+ {
+  "id": "twn-hsinchu",
+  "economy": "TWN",
+  "name": {
+   "es": "Parque Científico de Hsinchu (Fábricas 2, 3, 5, 8, 12 y 20; sede)",
+   "en": "Hsinchu Science Park (Fabs 2, 3, 5, 8, 12 and 20; headquarters)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 24.78,
+  "lon": 121.01,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "twn-taichung",
+  "economy": "TWN",
+  "name": {
+   "es": "Parque Científico del Centro de Taiwán (Fábrica 15 y respaldo avanzado)",
+   "en": "Central Taiwan Science Park (Fab 15 and advanced backend)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 24.22,
+  "lon": 120.6,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "twn-tainan",
+  "economy": "TWN",
+  "name": {
+   "es": "Parque Científico del Sur de Taiwán (Fábricas 6, 14, 18 y 22; respaldo avanzado)",
+   "en": "Southern Taiwan Science Park (Fabs 6, 14, 18 and 22; advanced backend)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 23.1,
+  "lon": 120.28,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "chn-nanjing",
+  "economy": "CHN",
+  "name": {
+   "es": "TSMC Nanjing (Fábrica 16, 12 pulgadas)",
+   "en": "TSMC Nanjing (Fab 16, 12-inch)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 32.06,
+  "lon": 118.8,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "chn-shanghai",
+  "economy": "CHN",
+  "name": {
+   "es": "TSMC China, Shanghái (Fábrica 10, 8 pulgadas)",
+   "en": "TSMC China, Shanghai (Fab 10, 8-inch)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 31.0,
+  "lon": 121.25,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "jpn-kumamoto",
+  "economy": "JPN",
+  "name": {
+   "es": "JASM, Kumamoto (Fábrica 23, 12 pulgadas; filial mayoritaria)",
+   "en": "JASM, Kumamoto (Fab 23, 12-inch; majority-owned subsidiary)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 32.87,
+  "lon": 130.83,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "usa-arizona",
+  "economy": "USA",
+  "name": {
+   "es": "TSMC Arizona (Fábrica 21, 12 pulgadas)",
+   "en": "TSMC Arizona (Fab 21, 12-inch)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 33.8,
+  "lon": -112.1,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "Posición aproximada a nivel de ciudad.",
+   "en": "Position approximate, at city level."
+  }
+ },
+ {
+  "id": "usa-washington",
+  "economy": "USA",
+  "name": {
+   "es": "TSMC Washington (Fábrica 11, 8 pulgadas)",
+   "en": "TSMC Washington (Fab 11, 8-inch)"
+  },
+  "kind": "fab",
+  "status": "operating",
+  "lat": 45.58,
+  "lon": -122.4,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+  "note": {
+   "es": "La fuente indica el estado de Washington; posición aproximada.",
+   "en": "The source gives Washington State; position approximate."
+  }
+ },
+ {
+  "id": "kor-office",
+  "economy": "KOR",
+  "name": {
+   "es": "Oficina de TSMC (atención al cliente, sin fábrica)",
+   "en": "TSMC office (customer support, no fab)"
+  },
+  "kind": "office",
+  "status": "operating",
+  "lat": 36.5,
+  "lon": 127.8,
+  "inScope": true,
+  "source": "tsmc_corp",
+  "url": "https://www.tsmc.com/english/aboutTSMC/index.htm",
+  "note": {
+   "es": "La fuente no precisa la ciudad; posición a nivel de país.",
+   "en": "The source does not name the city; position at country level."
+  }
+ },
+ {
+  "id": "deu-dresden",
+  "economy": "DEU",
+  "name": {
+   "es": "Dresde, Alemania (fábrica de tecnologías especializadas)",
+   "en": "Dresden, Germany (specialty technology fab)"
+  },
+  "kind": "fab",
+  "status": "construction",
+  "lat": 51.05,
+  "lon": 13.74,
+  "inScope": false,
+  "source": "tsmc_corp",
+  "url": "https://www.tsmc.com/english/aboutTSMC/index.htm",
+  "note": {
+   "es": "Fuera de las nueve economías del análisis. La construcción comenzó en 2024.",
+   "en": "Outside the nine economies in the analysis. Construction began in 2024."
+  }
+ }
+]

@@ -1,0 +1,43 @@
+---
+import { feature } from "topojson-client";
+import { geoNaturalEarth1, geoPath } from "d3-geo";
+import w110 from "world-atlas/countries-110m.json";
+import w50 from "world-atlas/countries-50m.json";
+import sites from "../data/sites.json";
+import { t, type Lang } from "../i18n/ui";
+import { countries, sources } from "../lib/data";
+import { u } from "../lib/url";
+const { lang } = Astro.props as { lang: Lang };
+const NUM: Record<string, string> = { TWN: "158", JPN: "392", KOR: "410", CHN: "156", MYS: "458", SGP: "702", PHL: "608", VNM: "704", USA: "840" };
+const byNum: Record<string, any> = Object.fromEntries(countries.map((c) => [NUM[c.iso3], c]));
+const f110: any[] = (feature(w110 as any, (w110 as any).objects.countries) as any).features.filter((f: any) => f.id !== "010");
+const sg = (feature(w50 as any, (w50 as any).objects.countries) as any).features.find((f: any) => f.id === "702");
+const W = 960;
+const proj = geoNaturalEarth1();
+proj.fitWidth(W, { type: "FeatureCollection", features: f110 } as any);
+const path = geoPath(proj).digits(1);
+const H = Math.ceil(path.bounds({ type: "FeatureCollection", features: f110 } as any)[1][1]) + 2;
+const baseD = f110.filter((f) => !byNum[f.id]).map((f) => path(f)).join("");
+const root = lang === "es" ? "/paises/" : "/en/countries/";
+const hl = f110.filter((f) => byNum[f.id]).map((f) => ({ c: byNum[f.id], d: path(f) as string }));
+const sgC = countries.find((c) => c.iso3 === "SGP")!;
+const [sgx, sgy] = proj([103.82, 1.35]) as number[];
+const pts = sites.map((s: any) => { const [x, y] = proj([s.lon, s.lat]) as number[]; return { s, x, y }; });
+const cls = (s: any) => (!s.inScope ? "m-out" : s.kind === "office" ? "m-of" : s.status === "construction" ? "m-co" : "m-op");
+const legend = [["m-hl", "map.hl"], ["m-base", "map.base"], ["m-op", "map.op"], ["m-co", "map.co"], ["m-of", "map.of"], ["m-out", "map.out"]];
+---
+<figure class="map">
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t(lang, "map.aria")}>
+    <path d={baseD} class="m-base" />
+    {hl.map((h) => <a href={u(root + h.c.slug)}><path d={h.d} class="m-hl"><title>{h.c.name[lang]}</title></path></a>)}
+    <a href={u(root + sgC.slug)}><path d={path(sg) as string} class="m-hl" /><circle cx={sgx} cy={sgy} r="4.5" class="m-hl"><title>{sgC.name[lang]}</title></circle></a>
+    {pts.map(({ s, x, y }) => s.kind === "office"
+      ? <path d={`M${x} ${y - 4.5}L${x + 4.5} ${y}L${x} ${y + 4.5}L${x - 4.5} ${y}Z`} class={cls(s)}><title>{s.name[lang]}</title></path>
+      : <circle cx={x} cy={y} r="3.4" class={cls(s)}><title>{s.name[lang]}</title></circle>)}
+  </svg>
+  <ul class="legend">{legend.map(([c, k]) => <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">{c === "m-of" ? <path d="M7 2L12 7L7 12L2 7Z" class={c} /> : c === "m-op" || c === "m-co" || c === "m-out" ? <circle cx="7" cy="7" r="4" class={c} /> : <rect x="1" y="3" width="12" height="8" class={c} />}</svg>{t(lang, k)}</li>)}</ul>
+  <p class="muted">{t(lang, "map.note")}</p>
+  <details><summary>{t(lang, "map.list")}</summary><div class="scroll"><table>
+    <thead><tr><th>{t(lang, "col.economy")}</th><th>{t(lang, "map.site")}</th><th>{t(lang, "map.type")}</th><th>{t(lang, "col.status")}</th><th>{t(lang, "col.source")}</th></tr></thead>
+    <tbody>{sites.map((s: any) => <tr><td>{s.economy}</td><td>{s.name[lang]} <span class="muted">{s.note[lang]}</span></td><td>{t(lang, s.kind === "office" ? "map.office" : "map.fab")}</td><td>{t(lang, `map.s.${s.status}`)}</td><td><a href={s.url} rel="noopener">{sources[s.source]?.name[lang]}</a></td></tr>)}</tbody></table></div></details>
+</figure>

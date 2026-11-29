@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2023",
+  "label": {
+   "es": "2023",
+   "en": "2023"
+  },
+  "basis": "annual",
+  "shares": {
+   "NA": 68,
+   "CN": 12,
+   "AP": 8,
+   "JP": 6,
+   "EMEA": 6
+  },
+  "status": "final",
+  "grade": "B",
+  "source": "tsmc_ir",
+  "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/qr/phase4_reports/2025-01/aecc9a6fffb8a1f01f8151e475ad0391860fd7a8/4Q24ManagementReport.pdf",
+  "note": ""
+ },
+ {
+  "id": "2024",
+  "label": {
+   "es": "2024",
+   "en": "2024"
+  },
+  "basis": "annual",
+  "shares": {
+   "NA": 70,
+   "CN": 11,
+   "AP": 10,
+   "JP": 5,
+   "EMEA": 4
+  },
+  "status": "final",
+  "grade": "B",
+  "source": "tsmc_ir",
+  "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/qr/phase4_reports/2025-01/aecc9a6fffb8a1f01f8151e475ad0391860fd7a8/4Q24ManagementReport.pdf",
+  "note": ""
+ },
+ {
+  "id": "2025",
+  "label": {
+   "es": "2025",
+   "en": "2025"
+  },
+  "basis": "annual",
+  "shares": {
+   "NA": 75,
+   "CN": 9,
+   "AP": 9,
+   "JP": 4,
+   "EMEA": 3
+  },
+  "status": "final",
+  "grade": "D",
+  "source": "press_secondary",
+  "source_url": "https://telecomlead.com/semiconductor/tsmc-delivers-record-2025-revenue-and-profit-as-ai-chip-demand-fuels-growth-us-expansion-accelerates-124150",
+  "note": "Reported by a press summary of TSMC results. Verify against TSMC's 4Q25 management report before citing."
+ },
+ {
+  "id": "4Q25",
+  "label": {
+   "es": "4.º trimestre 2025",
+   "en": "Q4 2025"
+  },
+  "basis": "quarter",
+  "shares": {
+   "NA": 74,
+   "CN": 9,
+   "AP": 9,
+   "JP": 4,
+   "EMEA": 4
+  },
+  "status": "final",
+  "grade": "B",
+  "source": "tsmc_ir",
+  "source_url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-04/5508a9df8981f587c73dbfaf9f577f142e22bbb1/1Q26ManagementReport.pdf",
+  "note": ""
+ },
+ {
+  "id": "1Q26",
+  "label": {
+   "es": "1.er trimestre 2026",
+   "en": "Q1 2026"
+  },
+  "basis": "quarter",
+  "shares": {
+   "NA": 76,
+   "CN": 7,
+   "AP": 9,
+   "JP": 4,
+   "EMEA": 4
+  },
+  "status": "final",
+  "grade": "B",
+  "source": "tsmc_ir",
+  "source_url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-04/5508a9df8981f587c73dbfaf9f577f142e22bbb1/1Q26ManagementReport.pdf",
+  "note": ""
+ }
+]
