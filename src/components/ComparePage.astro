@@ -1,0 +1,11 @@
+---
+import Base from "../layouts/Base.astro";
+import CompareApp from "./CompareApp.astro";
+import { t, type Lang } from "../i18n/ui";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+---
+<Base lang={lang} alt={alt} title={t(lang, "cmp.title")}>
+  <h1>{t(lang, "cmp.title")}</h1>
+  <p class="lead">{t(lang, "cmp.intro")}</p>
+  <CompareApp lang={lang} defaults={["TWN", "JPN", "SGP"]} />
+</Base>

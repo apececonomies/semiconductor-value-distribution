@@ -5,7 +5,9 @@ import { u } from "../lib/url";
 interface Props { lang: Lang; alt: string; title?: string }
 const { lang, alt, title } = Astro.props;
 const home = u(lang === "es" ? "/" : "/en/");
-const countriesHref = u(lang === "es" ? "/paises" : "/en/countries");
+const nav = lang === "es"
+  ? [["/paises", "nav.countries"], ["/indicadores", "nav.indicators"], ["/comparar", "nav.compare"]]
+  : [["/en/countries", "nav.countries"], ["/en/indicators", "nav.indicators"], ["/en/compare", "nav.compare"]];
 const other: Lang = lang === "es" ? "en" : "es";
 const pageTitle = title ? `${title} | ${t(lang, "site.name")}` : t(lang, "site.name");
 ---
@@ -23,7 +25,7 @@ const pageTitle = title ? `${title} | ${t(lang, "site.name")}` : t(lang, "site.n
   <body>
     <header class="site-header"><div class="wrap bar">
       <a class="brand" href={home}>{t(lang, "site.name")}</a>
-      <nav><a href={countriesHref}>{t(lang, "nav.countries")}</a></nav>
+      <nav>{nav.map(([h, k]) => <a href={u(h)}>{t(lang, k)}</a>)}</nav>
       <a class="lang" href={u(alt)} hreflang={other} lang={other}>{t(other, "lang.name")}</a>
     </div></header>
     <main class="wrap"><slot /></main>

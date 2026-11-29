@@ -1,0 +1,31 @@
+---
+import { t, type Lang } from "../i18n/ui";
+import { countries, indicators, series } from "../lib/data";
+const { lang, fixed, defaults, table = true } = Astro.props as { lang: Lang; fixed?: string; defaults: string[]; table?: boolean };
+const inds = indicators.filter((i) => i.lens === "country" && i.id !== "population" || i.id === "population");
+const color = (iso: string) => `var(--c-${iso.toLowerCase()})`;
+const statuses = ["final", "estimated", "projection", "partial", "unavailable"];
+const payload = {
+  lang, fixed, from: 2020,
+  countries: countries.map((c) => ({ iso: c.iso3, name: c.name[lang], color: color(c.iso3) })),
+  indicators: inds.filter((i) => i.lens === "country").map((i) => ({
+    id: i.id, name: i.name[lang], unit: i.unit, decimals: i.decimals,
+    rows: Object.fromEntries(countries.map((c) => [c.iso3, series(i.id, c.iso3).map((o) => [o.year, o.value, o.status])])),
+  })),
+  labels: {
+    none: t(lang, "cmp.none"), proj: t(lang, "chart.proj"), na: t(lang, "na.label"), economy: t(lang, "col.economy"), value: t(lang, "col.value"),
+    year: t(lang, "col.year"), status: t(lang, "col.status"), ...Object.fromEntries(statuses.map((s) => [s, t(lang, `status.${s}`)])),
+  },
+};
+---
+<div data-compare class="cmp">
+  {!fixed && <label class="fld">{t(lang, "cmp.indicator")}
+    <select data-ind>{payload.indicators.map((i) => <option value={i.id} selected={i.id === "gdp_growth"}>{i.name}</option>)}</select></label>}
+  <fieldset class="cx"><legend>{t(lang, "cmp.economies")}</legend>
+    {countries.map((c) => <label><input type="checkbox" data-c={c.iso3} checked={defaults.includes(c.iso3)} /><i class="sw-dot" style={`background:${color(c.iso3)}`}></i>{c.name[lang]}</label>)}
+  </fieldset>
+  <div data-chart></div>
+  {table && <div data-table aria-live="polite"></div>}
+  <script is:inline type="application/json" id="svd-data" set:html={JSON.stringify(payload).replace(/</g, "\\u003c")}></script>
+</div>
+<script>import "../scripts/compare.ts";</script>

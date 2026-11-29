@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import CompareApp from "./CompareApp.astro";
+import StatusBadge from "./StatusBadge.astro";
+import { t, type Lang } from "../i18n/ui";
+import { countries, indicators, sources, latest, fmt } from "../lib/data";
+const { lang, id, alt } = Astro.props as { lang: Lang; id: string; alt: string };
+const ind = indicators.find((i) => i.id === id)!;
+const prov: Record<string, string> = { worldbank: "worldbank_wdi", imf: "imf_weo" };
+const defs = ind.sources.map((s: any) => {
+  const list = (s.countries === "*" ? countries.filter((c) => !(s.exclude || []).includes(c.iso3)) : countries.filter((c) => s.countries.includes(c.iso3))).map((c) => c.name[lang]);
+  return `${sources[prov[s.provider]]?.name[lang] ?? s.provider} (${s.code ?? "manual"}): ${list.join(", ")}`;
+});
+const rows = countries.map((c) => ({ c, o: latest(id, c.iso3) })).sort((a, b) => (b.o?.value ?? -Infinity) - (a.o?.value ?? -Infinity));
+---
+<Base lang={lang} alt={alt} title={ind.name[lang]}>
+  <h1>{ind.name[lang]}</h1>
+  <section class="g"><h2>{t(lang, "ind.chart")}</h2>
+    <CompareApp lang={lang} fixed={id} table={false} defaults={countries.map((c) => c.iso3)} /></section>
+  <section class="g"><h2>{t(lang, "ind.latest")}</h2>
+    <table><thead><tr><th>{t(lang, "col.economy")}</th><th>{t(lang, "col.value")}</th><th>{t(lang, "col.year")}</th><th>{t(lang, "col.status")}</th></tr></thead>
+    <tbody>{rows.map(({ c, o }) => <tr><td><i class="sw-dot" style={`background:var(--c-${c.iso3.toLowerCase()})`}></i>{c.name[lang]}</td>
+      {o ? <><td>{fmt(o.value, ind.unit, lang, ind.decimals)}</td><td>{o.year}</td><td><StatusBadge kind={o.status as any} lang={lang} /></td></>
+         : <td colspan="3" class="muted">{t(lang, "na.label")}</td>}</tr>)}</tbody></table></section>
+  <section class="g"><h2>{t(lang, "ind.sources")}</h2><ul>{defs.map((d) => <li>{d}</li>)}</ul></section>
+</Base>

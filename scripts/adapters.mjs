@@ -22,18 +22,18 @@ async function worldbank(src, countries, ctx) {
     country: r.countryiso3code, year: Number(r.date), value: r.value * (src.scale ?? 1),
     status: "final", source: "worldbank_wdi", source_url: url }));
 }
-let imfMeta;
+// The DataMapper API does not expose the year when IMF estimates start, so we use a conservative rule:
+// current year or later = projection, previous year = estimated, earlier = final.
+const imfStatus = (y, now) => (y >= now ? "projection" : y === now - 1 ? "estimated" : "final");
 async function imf(src, countries, ctx) {
-  imfMeta ??= await getJson("https://www.imf.org/external/datamapper/api/v1/indicators");
-  const projFrom = imfMeta?.indicators?.[src.code]?.["projection-year"];
   const out = [];
   for (const c of countries) {
     const url = `https://www.imf.org/external/datamapper/api/v1/${src.code}/${c}`;
     const j = await getJson(url);
     for (const [y, v] of Object.entries(j?.values?.[src.code]?.[c] ?? {})) {
-      if (v === null || Number(y) < ctx.from) continue;
+      if (v === null || Number(y) < ctx.from || Number(y) > ctx.to) continue;
       out.push({ country: c, year: Number(y), value: v * (src.scale ?? 1),
-        status: projFrom && Number(y) >= projFrom ? "projection" : "final", source: "imf_weo", source_url: url });
+        status: imfStatus(Number(y), ctx.to), source: "imf_weo", source_url: url });
     }
     await sleep(300);
   }

@@ -1,0 +1,7 @@
+---
+import IndicatorPage from "../../components/IndicatorPage.astro";
+import { indicators } from "../../components/../lib/data";
+export function getStaticPaths() { return indicators.filter((i) => i.lens === "country").map((i) => ({ params: { id: i.id } })); }
+const { id } = Astro.params;
+---
+<IndicatorPage lang="es" id={id} alt={`/en/indicators/${id}`} />

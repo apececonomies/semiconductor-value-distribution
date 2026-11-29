@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import { indicators } from "../lib/data";
+import { t, type Lang } from "../i18n/ui";
+import { u } from "../lib/url";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+const root = lang === "es" ? "/indicadores/" : "/en/indicators/";
+const inds = indicators.filter((i) => i.lens === "country");
+const cats = [...new Set(inds.map((i) => i.category))];
+---
+<Base lang={lang} alt={alt} title={t(lang, "ind.title")}>
+  <h1>{t(lang, "ind.title")}</h1>
+  <p class="lead">{t(lang, "ind.intro")}</p>
+  {cats.map((c) => <section class="g"><h2>{t(lang, `ind.cat.${c}`)}</h2>
+    <ul>{inds.filter((i) => i.category === c).map((i) => <li><a href={u(root + i.id)}>{i.name[lang]}</a></li>)}</ul></section>)}
+</Base>

@@ -49,3 +49,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cards{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
 .cards li{border-top:4px solid var(--rule);padding-top:.6rem}.cards a{font:600 1.2rem var(--head);display:block}.cards span{font-size:.85rem;color:var(--muted)}
 .prose{max-width:68ch}
+.bar{flex-wrap:wrap;padding-block:.5rem}.bar nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+.cmp .fld{display:grid;gap:.3rem;font-size:.9rem;max-width:28rem;margin-bottom:1rem}
+.cmp select{font:inherit;padding:.5rem;border:1px solid var(--rule);border-radius:.25rem;background:#fff;color:var(--ink)}
+.cx{border:1px solid var(--rule);border-radius:.25rem;padding:.6rem 1rem;margin:0 0 1.25rem;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.cx legend{font-size:.85rem;color:var(--muted);padding:0 .3rem}.cx label{display:inline-flex;align-items:center;gap:.4rem}
+.sw-dot{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;margin-right:.4rem}
+[data-chart] svg{width:100%;height:auto;max-width:44rem}
+[data-chart] text{fill:var(--muted);font:11px var(--sans)}[data-chart] .gl{stroke:var(--rule)}
+table{border-collapse:collapse;width:100%;max-width:44rem;font-size:.9rem}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--rule)}th{font-weight:600;color:var(--muted);font-size:.8rem}
