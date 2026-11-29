@@ -1,0 +1,90 @@
+{
+ "indicator": "tsmc_capex_usd",
+ "updated": "2026-11-29T07:58:05.866Z",
+ "observations": [
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2020,
+   "value": 17200000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/static/annualReports/2020/english/index.html",
+   "note": "Capital spending as stated in TSMC's 2020 annual report",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2021,
+   "value": 30000000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/sites/ir/annual-report/2021/2021_Annual%20Report_E.pdf",
+   "note": "Rounded: stated as US$30 billion in TSMC's 2021 annual report",
+   "provider": "manual"
+  },
+  {
+   "grade": "D",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2023,
+   "value": 30450000000,
+   "status": "final",
+   "source": "press_secondary",
+   "source_url": "https://news.ltn.com.tw/news/focus/breakingnews/4556782",
+   "note": "Reported by press quoting TSMC. Verify against TSMC's annual report before citing",
+   "provider": "manual"
+  },
+  {
+   "grade": "D",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2024,
+   "value": 29800000000,
+   "status": "final",
+   "source": "press_secondary",
+   "source_url": "https://www.taiwannews.com.tw/en/news/6017085",
+   "note": "Reported by press quoting TSMC. Verify against TSMC's annual report before citing",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2025,
+   "value": 40900000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC%204Q25%20Transcript.pdf",
+   "note": "Capital expenditures as stated in the 4Q25 earnings call transcript",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2026,
+   "value": 54000000000,
+   "status": "projection",
+   "source": "tsmc_ir",
+   "source_url": "https://pr.tsmc.com/japanese/news/3281",
+   "note": "Guidance: TSMC's 2026 capital budget range is US$52 to US$56 billion; the value shown is the midpoint",
+   "provider": "manual"
+  },
+  {
+   "grade": "D",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2026,
+   "value": 40640000000,
+   "status": "partial",
+   "source": "press_secondary",
+   "source_url": "https://fourweekmba.com/ai-tsmc-q3-revenue-rises-to-46-7b-with-a-66-4-gross-margin/",
+   "note": "Partial year (January to September) as cited by a third-party summary of TSMC's 3Q26 management report. Verify against the primary report",
+   "provider": "manual"
+  }
+ ]
+}

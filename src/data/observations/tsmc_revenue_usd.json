@@ -1,0 +1,90 @@
+{
+ "indicator": "tsmc_revenue_usd",
+ "updated": "2026-11-29T07:58:05.866Z",
+ "observations": [
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2020,
+   "value": 45510000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/static/annualReports/2020/english/index.html",
+   "note": "Consolidated net revenue in US dollars as reported by TSMC (global company total; not Taiwan's GDP)",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2021,
+   "value": 56820000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/sites/ir/annual-report/2021/2021_Annual%20Report_E.pdf",
+   "note": "Consolidated net revenue in US dollars as reported by TSMC",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2022,
+   "value": 75880000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/static/annualReports/2022/english/index.html",
+   "note": "Consolidated net revenue in US dollars as reported by TSMC",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2023,
+   "value": 69300000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/qr/phase4_reports/2025-01/aecc9a6fffb8a1f01f8151e475ad0391860fd7a8/4Q24ManagementReport.pdf",
+   "note": "Consolidated net revenue in US dollars as reported by TSMC",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2024,
+   "value": 90080000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/qr/phase4_reports/2025-01/aecc9a6fffb8a1f01f8151e475ad0391860fd7a8/4Q24ManagementReport.pdf",
+   "note": "Consolidated net revenue in US dollars as reported by TSMC",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2025,
+   "value": 122000000000,
+   "status": "final",
+   "source": "tsmc_ir",
+   "source_url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC%204Q25%20Transcript.pdf",
+   "note": "Rounded to US22 billion as stated in the 4Q25 earnings call transcript; the exact figure is pending from the 4Q25 management report",
+   "provider": "manual"
+  },
+  {
+   "grade": "B",
+   "retrieved_at": "2026-11-29T07:58:05.866Z",
+   "country": "TWN",
+   "year": 2026,
+   "value": 122820000000,
+   "status": "partial",
+   "source": "tsmc_ir",
+   "source_url": "https://pr.tsmc.com/english/news/3346",
+   "note": "Partial year (January to September). Sum calculated by this wiki of reported quarterly net revenue: Q1 US$35.90B, Q2 US$40.20B, Q3 US$46.72B. Q3 figures were not yet approved by TSMC's Board at release.",
+   "provider": "manual"
+  }
+ ]
+}
