@@ -1,14 +1,14 @@
 ---
 import { t, type Lang } from "../i18n/ui";
 import { countries, indicators, series } from "../lib/data";
-const { lang, fixed, defaults, table = true } = Astro.props as { lang: Lang; fixed?: string; defaults: string[]; table?: boolean };
-const inds = indicators.filter((i) => i.lens === "country" && i.id !== "population" || i.id === "population");
+const { lang, fixed, defaults, table = true, ids } = Astro.props as { lang: Lang; fixed?: string; defaults: string[]; table?: boolean; ids?: string[] };
+const inds = ids ? indicators.filter((i) => ids.includes(i.id)) : indicators.filter((i) => i.lens === "country");
 const color = (iso: string) => `var(--c-${iso.toLowerCase()})`;
 const statuses = ["final", "estimated", "projection", "partial", "unavailable"];
 const payload = {
   lang, fixed, from: 2020,
   countries: countries.map((c) => ({ iso: c.iso3, name: c.name[lang], color: color(c.iso3) })),
-  indicators: inds.filter((i) => i.lens === "country").map((i) => ({
+  indicators: inds.map((i) => ({
     id: i.id, name: i.name[lang], unit: i.unit, decimals: i.decimals,
     rows: Object.fromEntries(countries.map((c) => [c.iso3, series(i.id, c.iso3).map((o) => [o.year, o.value, o.status])])),
   })),

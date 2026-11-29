@@ -1,7 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
 import { t, type Lang } from "../i18n/ui";
+import { u } from "../lib/url";
 const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+const logs = Object.values(import.meta.glob("../data/sources/update-log.json", { eager: true, import: "default" })) as any[];
+const log = logs[0];
+const es = lang === "es", p = es ? "" : "/en";
+const cards = [["card.countries", es ? "/paises" : "/countries", "nav.countries"], ["card.indicators", es ? "/indicadores" : "/indicators", "nav.indicators"], ["card.compare", es ? "/comparar" : "/compare", "nav.compare"], ["card.tsmc", "/tsmc", "nav.tsmc"]];
 ---
 <Base lang={lang} alt={alt}>
   <h1>{t(lang, "site.name")}</h1>
@@ -10,5 +15,8 @@ const { lang, alt } = Astro.props as { lang: Lang; alt: string };
     <div><h2>{t(lang, "home.q1.title")}</h2><p>{t(lang, "home.q1.body")}</p></div>
     <div><h2>{t(lang, "home.q2.title")}</h2><p>{t(lang, "home.q2.body")}</p></div>
   </div>
-  <p class="status">{t(lang, "home.status")}</p>
+  <section class="g"><h2>{t(lang, "home.explore")}</h2>
+    <ul class="cards">{cards.map(([d, h, n]) => <li><a href={u(p + h)}>{t(lang, n)}</a><span>{t(lang, "home." + d)}</span></li>)}</ul></section>
+  <section class="g"><h2>{t(lang, "home.data")}</h2>
+    <p class="status">{log ? `${t(lang, "home.data.updated")}: ${String(log.run_at).slice(0, 10)}. ${log.sources_ok} / ${log.sources_ok + log.sources_failed} ${t(lang, "home.data.sources")}. ` : ""}{t(lang, "home.layer")}</p></section>
 </Base>

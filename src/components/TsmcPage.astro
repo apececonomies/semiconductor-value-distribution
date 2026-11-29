@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+import CompareApp from "./CompareApp.astro";
+import LineChart from "./LineChart.astro";
+import StatusBadge from "./StatusBadge.astro";
+import EvidenceBadge from "./EvidenceBadge.astro";
+import { t, type Lang } from "../i18n/ui";
+import { tsmcText } from "../i18n/tsmc";
+import { countries, series, sources, fmt, FROM, TO } from "../lib/data";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+const x = tsmcText[lang];
+const years = Array.from({ length: TO - FROM + 1 }, (_, i) => FROM + i);
+const metrics = [["tsmc_revenue_usd", x.revenue], ["tsmc_capex_usd", x.capex]] as const;
+const final = series("tsmc_revenue_usd", "TWN").filter((o) => o.status === "final");
+---
+<Base lang={lang} alt={alt} title={x.title}>
+  <h1>{x.title}</h1>
+  {x.intro.map((p) => <p>{p}</p>)}
+  <p class="status">{x.rules}</p>
+  <section class="g"><h2>{x.company}</h2><p>{x.companyNote}</p>
+    <LineChart lang={lang} title={x.revenue} unit="usd" decimals={1} color="var(--c-twn)" pts={final} />
+    {metrics.map(([id, label]) => <div><h3>{label}</h3><div class="scroll"><table>
+      <thead><tr><th>{t(lang, "col.year")}</th><th>{t(lang, "col.value")}</th><th>{t(lang, "col.status")}</th><th>{t(lang, "col.grade")}</th><th>{t(lang, "col.source")}</th><th>{t(lang, "col.note")}</th></tr></thead>
+      <tbody>{years.flatMap((y) => {
+        const rows = series(id, "TWN").filter((o) => o.year === y);
+        return rows.length ? rows.map((o) => <tr><td>{y}</td><td>{fmt(o.value, "usd", lang, 1)}</td><td><StatusBadge kind={o.status as any} lang={lang} /></td><td><EvidenceBadge grade={o.grade as any} lang={lang} /></td>
+          <td>{o.source_url ? <a href={o.source_url} rel="noopener">{sources[o.source]?.name[lang] ?? o.source}</a> : sources[o.source]?.name[lang]}</td><td class="muted">{o.note}</td></tr>)
+          : [<tr><td>{y}</td><td colspan="5" class="muted">{t(lang, "tsmc.unverified")}</td></tr>];
+      })}</tbody></table></div></div>)}
+  </section>
+  <section class="g"><h2>{x.industry}</h2><p>{x.industryNote}</p>
+    <CompareApp lang={lang} fixed="semi_exports_ic_usd" ids={["semi_exports_ic_usd"]} defaults={countries.filter((c) => c.iso3 !== "TWN").map((c) => c.iso3)} />
+    <p class="status">{x.taiwan}</p></section>
+  <section class="g"><h2>{x.limits}</h2><p>{x.limitsIntro}</p>
+    <ul>{x.items.map((i) => <li><strong>{i.name}.</strong> {i.why} <span class="muted">{i.plan}</span></li>)}</ul></section>
+</Base>

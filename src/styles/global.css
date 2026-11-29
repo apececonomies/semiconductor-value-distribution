@@ -59,3 +59,4 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 [data-chart] text{fill:var(--muted);font:11px var(--sans)}[data-chart] .gl{stroke:var(--rule)}
 table{border-collapse:collapse;width:100%;max-width:44rem;font-size:.9rem}
 th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--rule)}th{font-weight:600;color:var(--muted);font-size:.8rem}
+.scroll{overflow-x:auto}.scroll table{min-width:44rem}

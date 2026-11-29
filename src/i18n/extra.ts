@@ -18,6 +18,9 @@ export const extra: Record<Lang, Record<string, string>> = {
     "col.economy": "Economía", "col.value": "Valor", "col.year": "Año", "col.status": "Estado", "col.source": "Fuente",
     "cmp.title": "Comparar economías", "cmp.intro": "Elige un indicador y las economías. La escala se ajusta a tu selección y el enlace de la página conserva tu elección.",
     "cmp.indicator": "Indicador", "cmp.economies": "Economías", "cmp.none": "Selecciona al menos una economía con datos.",
+    "nav.tsmc": "Capa TSMC", "col.note": "Nota", "col.grade": "Grado", "col.source": "Fuente", "tsmc.unverified": "Sin dato verificado al publicar",
+    "home.explore": "Explora", "home.card.countries": "Perfil de cada economía: indicadores clave y tendencias.", "home.card.indicators": "Cada indicador con sus fuentes.", "home.card.compare": "Compara economías con escala ajustable.", "home.card.tsmc": "Dónde se desarrolla la cadena de TSMC y qué se puede medir.",
+    "home.data": "Estado de los datos", "home.data.updated": "Última actualización automática", "home.data.sources": "fuentes consultadas sin errores", "home.layer": "La capa TSMC cubre hoy ingresos y gasto de capital de TSMC y exportaciones de circuitos integrados. Aún no cubre valor agregado doméstico ni incentivos públicos.",
   },
   en: {
     "nav.countries": "Economies", "countries.title": "Economies", "countries.intro": "The nine APEC economies in the analysis. Data from 2020.",
@@ -37,5 +40,8 @@ export const extra: Record<Lang, Record<string, string>> = {
     "col.economy": "Economy", "col.value": "Value", "col.year": "Year", "col.status": "Status", "col.source": "Source",
     "cmp.title": "Compare economies", "cmp.intro": "Pick an indicator and the economies. The scale adjusts to your selection and the page link keeps your choice.",
     "cmp.indicator": "Indicator", "cmp.economies": "Economies", "cmp.none": "Select at least one economy with data.",
+    "nav.tsmc": "TSMC layer", "col.note": "Note", "col.grade": "Grade", "col.source": "Source", "tsmc.unverified": "No verified figure at publication",
+    "home.explore": "Explore", "home.card.countries": "Profile of each economy: key indicators and trends.", "home.card.indicators": "Each indicator with its sources.", "home.card.compare": "Compare economies with an adjustable scale.", "home.card.tsmc": "Where TSMC’s supply chain develops and what can be measured.",
+    "home.data": "Data status", "home.data.updated": "Last automatic update", "home.data.sources": "sources queried without errors", "home.layer": "The TSMC layer currently covers TSMC revenue and capital expenditure and integrated circuit exports. It does not yet cover domestic value added or public incentives.",
   },
 };

@@ -2,7 +2,7 @@ import countriesRaw from "../data/countries.json";
 import registry from "../data/indicators/registry.json";
 import sourcesRaw from "../data/sources/sources.json";
 export { fmt, axisScale } from "./format";
-export type Obs = { country: string; year: number; value: number; status: string; grade: string; source: string; provider?: string; source_url?: string; retrieved_at?: string };
+export type Obs = { country: string; year: number; value: number; status: string; grade: string; source: string; provider?: string; note?: string; source_url?: string; retrieved_at?: string };
 const files = import.meta.glob("../data/observations/*.json", { eager: true, import: "default" }) as Record<string, { indicator: string; observations: Obs[] }>;
 export const FROM = 2020;
 export const TO = new Date().getFullYear();

@@ -60,4 +60,25 @@ async function manual(src, countries, ctx) {
     return { ...o, year: Number(o.year), value: Number(o.value) };
   });
 }
-export const adapters = { worldbank, imf, manual };
+// UN Comtrade public preview API (free, no key, one reporter and one year per request).
+// Taiwan is deliberately not requested: UN Comtrade lists it under "Other Asia, nes" and we have not verified that series.
+const CT = { CHN: [156], JPN: [392], KOR: [410], MYS: [458], SGP: [702], PHL: [608], VNM: [704], USA: [842, 840] };
+async function comtrade(src, countries, ctx) {
+  const out = [];
+  for (const iso of countries) {
+    for (let y = ctx.from; y < ctx.to; y++) {
+      for (const code of CT[iso] ?? []) {
+        const url = `https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=${code}&period=${y}&flowCode=${src.flow ?? "X"}&partnerCode=0&cmdCode=${src.code}&maxRecords=500&format=json`;
+        let j;
+        try { j = await getJson(url); } catch (e) { if (/HTTP 4\d\d/.test(e.message) && !/HTTP 429/.test(e.message)) continue; throw e; }
+        const rows = j?.data ?? [];
+        const r = rows.find((x) => Number(x.partnerCode) === 0 && (x.customsCode ?? "C00") === "C00" && Number(x.motCode ?? 0) === 0) ?? rows[0];
+        const v = r && (r.primaryValue ?? r.fobvalue ?? r.tradeValue);
+        await sleep(300);
+        if (v != null) { out.push({ country: iso, year: y, value: Number(v), status: "final", source: "un_comtrade", source_url: url, note: `HS ${src.code}, exports to World, UN Comtrade public preview` }); break; }
+      }
+    }
+  }
+  return out;
+}
+export const adapters = { worldbank, imf, manual, comtrade };
