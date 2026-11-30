@@ -1,0 +1,52 @@
+---
+import Base from "../layouts/Base.astro";
+import EvidenceBadge from "./EvidenceBadge.astro";
+import { t, type Lang } from "../i18n/ui";
+import { countries, series, fmt, sources } from "../lib/data";
+import { u } from "../lib/url";
+import C from "../data/company/conclusions.json";
+import geo from "../data/company/revenue_geography.json";
+import sites from "../data/sites.json";
+const { lang, alt } = Astro.props as { lang: Lang; alt: string };
+const root = lang === "es" ? "/paises/" : "/en/countries/";
+const raw = import.meta.glob("../content/overviews/*.es.md", { eager: true, query: "?raw", import: "default" }) as Record<string, string>;
+const role = (slug: string) => (raw[`../content/overviews/${slug}.es.md`] ?? "").match(/\*\*Actividad Principal:\*\*\s*(.+)/)?.[1] ?? "";
+const r25: any = geo.find((g) => g.id === "2025"), r23: any = geo.find((g) => g.id === "2023");
+const es = lang === "es";
+const revCell = (iso: string) => iso === "CHN" ? `${t(lang, "geo.CN")}: ${r25.shares.CN} %` : iso === "JPN" ? `${t(lang, "geo.JP")}: ${r25.shares.JP} %` : iso === "USA" ? `${t(lang, "geo.NA")}: ${r25.shares.NA} % ${es ? "(región; incluye otros países)" : "(region; includes other countries)"}` : `${t(lang, "geo.AP")} ${es ? "(sin China ni Japón; grupo)" : "(excl. China and Japan; group)"}: ${r25.shares.AP} %`;
+const siteCell = (iso: string) => {
+  const s = (sites as any[]).filter((x) => x.economy === iso && x.inScope); if (!s.length) return t(lang, "m.nosites");
+  const n = (k: string, st: string) => s.filter((x) => x.kind === k && x.status === st).length;
+  return [[n("fab", "operating"), "m.site.fab", "m.site.operating"], [n("fab", "construction"), "m.site.fab", "m.site.construction"], [n("office", "operating"), "m.site.office", ""], [n("affiliate", "operating"), "m.site.affiliate", ""]]
+    .filter((x) => x[0]).map((x) => `${x[0]} ${t(lang, x[1] as string)}${x[2] ? " " + t(lang, x[2] as string) : ""}`).join("; ");
+};
+const ic = countries.map((c) => { const s = series("semi_exports_ic_usd", c.iso3).filter((o) => o.status === "final" || o.status === "estimated"); return { c, first: s.find((o) => o.year === 2020), last: s[s.length - 1] }; });
+const chg = (a?: any, b?: any) => a && b && a.year !== b.year ? `${((b.value / a.value - 1) * 100) >= 0 ? "+" : ""}${Math.round((b.value / a.value - 1) * 100)} %` : "—";
+const regs = ["NA", "CN", "AP", "JP", "EMEA"];
+---
+<Base lang={lang} alt={alt} title={t(lang, "concl.title")}>
+  <h1>{t(lang, "concl.title")}</h1>
+  <p class="status">{t(lang, "concl.disclaimer")}</p>
+  <section class="g"><h2>{t(lang, "concl.found")}</h2>
+    <ol>{C.findings.map((f: any) => <li><p>{f[lang]}</p><p class="muted">{f.grades.map((g: string) => <EvidenceBadge grade={g as any} lang={lang} />)} {f.links.map((l: any) => <a href={l.url} rel="noopener" class="cell-g">{l.label[lang]}</a>)}</p></li>)}</ol></section>
+  <section class="g"><h2>{t(lang, "concl.matrix")}</h2><p class="muted">{t(lang, "concl.matrix.note")}</p>
+    <div class="scroll"><table><thead><tr><th>{t(lang, "col.economy")}</th><th>{t(lang, "m.sites")}</th><th>{t(lang, "m.rev")}</th><th>{t(lang, "m.support")}</th><th>{t(lang, "m.ic")}</th><th>{t(lang, "m.role")}</th></tr></thead>
+    <tbody>{countries.map((c) => { const k = ic.find((x) => x.c.iso3 === c.iso3)!, sp = (C.support as any)[c.iso3]; return <tr>
+      <td><a href={u(root + c.slug)}>{c.name[lang]}</a></td><td>{siteCell(c.iso3)}</td><td>{revCell(c.iso3)}</td>
+      <td>{sp[lang]}{sp.grade && <EvidenceBadge grade={sp.grade} lang={lang} />}</td>
+      <td>{k.last ? <>{fmt(k.last.value, "usd", lang, 1)} <span class="muted">({k.last.year})</span></> : <span class="muted">{t(lang, "chg.nodata")}</span>}</td>
+      <td class="muted">{role(c.slug)}</td></tr>; })}</tbody></table></div></section>
+  <section class="g"><h2>{t(lang, "concl.change")}</h2>
+    <h3>{t(lang, "chg.ic")}</h3>
+    <div class="scroll"><table><thead><tr><th>{t(lang, "col.economy")}</th><th>{t(lang, "chg.first")}</th><th>{t(lang, "chg.last")}</th><th>{t(lang, "chg.var")}</th></tr></thead>
+    <tbody>{ic.map(({ c, first, last }) => <tr><td>{c.name[lang]}</td><td>{first ? fmt(first.value, "usd", lang, 1) : <span class="muted">{t(lang, "chg.nodata")}</span>}</td>
+      <td>{last ? <>{fmt(last.value, "usd", lang, 1)} <span class="muted">({last.year})</span></> : <span class="muted">{t(lang, "chg.nodata")}</span>}</td><td>{chg(first, last)}</td></tr>)}</tbody></table></div>
+    <p class="muted">{t(lang, "chg.icnote")} <EvidenceBadge grade="A" lang={lang} /></p>
+    <h3>{t(lang, "chg.geo")}</h3>
+    <div class="scroll"><table><thead><tr><th>{t(lang, "chg.region")}</th><th>2023</th><th>2025</th><th>{t(lang, "chg.pp")}</th></tr></thead>
+    <tbody>{regs.map((k) => <tr><td>{t(lang, `geo.${k}`)}</td><td>{r23.shares[k]} %</td><td>{r25.shares[k]} %</td><td>{r25.shares[k] - r23.shares[k] > 0 ? "+" : ""}{r25.shares[k] - r23.shares[k]}</td></tr>)}</tbody></table></div>
+    <h3>{t(lang, "chg.timeline")}</h3>
+    <ul class="tl">{C.timeline.map((x: any) => <li><b>{x.d}</b> {x[lang]} <EvidenceBadge grade={x.grade} lang={lang} /> <a href={x.url} rel="noopener">{t(lang, "col.source")}</a></li>)}</ul></section>
+  <section class="g"><h2>{t(lang, "concl.cannot")}</h2><ul>{(C.cannot as any)[lang].map((x: string) => <li>{x}</li>)}</ul></section>
+  <section class="g"><h2>{t(lang, "concl.would")}</h2><ul>{(C.would as any)[lang].map((x: string) => <li>{x}</li>)}</ul></section>
+</Base>

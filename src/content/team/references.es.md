@@ -1,0 +1,12 @@
+---
+status: approved
+---
+- SK hynix (2024). Acuerdo de desarrollo de HBM4 y encapsulado avanzado con TSMC.
+- Shin, J.-S. (2017). Dynamic catch-up strategy, capability expansion and changing windows of opportunity in the memory industry. Research Policy, 46(2), 404–416.
+- OCDE (2019). Measuring distortions in international markets: The semiconductor value chain.
+- Ministerio de Comercio, Industria y Recursos de Corea. Balance de exportaciones de 2025.
+- National Assembly Budget Office (2026). Achieving $700 Billion in K-Exports, n.º 142.
+- NVIDIA. Annual Report 2025, estados financieros consolidados.
+- SIA y Boston Consulting Group (2024). Emerging Resilience in the Semiconductor Supply Chain.
+- TSMC. Formulario 20-F de 2025, distribución geográfica de ingresos.
+- [1, 11] TSMC, informe anual de 2024 (p. 1 de este resumen), y NIST, TSMC Arizona.

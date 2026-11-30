@@ -23,8 +23,8 @@ const hl = f110.filter((f) => byNum[f.id]).map((f) => ({ c: byNum[f.id], d: path
 const sgC = countries.find((c) => c.iso3 === "SGP")!;
 const [sgx, sgy] = proj([103.82, 1.35]) as number[];
 const pts = sites.map((s: any) => { const [x, y] = proj([s.lon, s.lat]) as number[]; return { s, x, y }; });
-const cls = (s: any) => (!s.inScope ? "m-out" : s.kind === "office" ? "m-of" : s.status === "construction" ? "m-co" : "m-op");
-const legend = [["m-hl", "map.hl"], ["m-base", "map.base"], ["m-op", "map.op"], ["m-co", "map.co"], ["m-of", "map.of"], ["m-out", "map.out"]];
+const cls = (s: any) => (!s.inScope ? "m-out" : s.kind === "office" ? "m-of" : s.kind === "affiliate" ? "m-af" : s.status === "construction" ? "m-co" : "m-op");
+const legend = [["m-hl", "map.hl"], ["m-base", "map.base"], ["m-op", "map.op"], ["m-co", "map.co"], ["m-of", "map.of"], ["m-af", "map.af"], ["m-out", "map.out"]];
 ---
 <figure class="map">
   <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t(lang, "map.aria")}>
@@ -33,11 +33,12 @@ const legend = [["m-hl", "map.hl"], ["m-base", "map.base"], ["m-op", "map.op"], 
     <a href={u(root + sgC.slug)}><path d={path(sg) as string} class="m-hl" /><circle cx={sgx} cy={sgy} r="4.5" class="m-hl"><title>{sgC.name[lang]}</title></circle></a>
     {pts.map(({ s, x, y }) => s.kind === "office"
       ? <path d={`M${x} ${y - 4.5}L${x + 4.5} ${y}L${x} ${y + 4.5}L${x - 4.5} ${y}Z`} class={cls(s)}><title>{s.name[lang]}</title></path>
+      : s.kind === "affiliate" ? <rect x={x - 3.6} y={y - 3.6} width="7.2" height="7.2" class={cls(s)}><title>{s.name[lang]}</title></rect>
       : <circle cx={x} cy={y} r="3.4" class={cls(s)}><title>{s.name[lang]}</title></circle>)}
   </svg>
-  <ul class="legend">{legend.map(([c, k]) => <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">{c === "m-of" ? <path d="M7 2L12 7L7 12L2 7Z" class={c} /> : c === "m-op" || c === "m-co" || c === "m-out" ? <circle cx="7" cy="7" r="4" class={c} /> : <rect x="1" y="3" width="12" height="8" class={c} />}</svg>{t(lang, k)}</li>)}</ul>
+  <ul class="legend">{legend.map(([c, k]) => <li><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">{c === "m-of" ? <path d="M7 2L12 7L7 12L2 7Z" class={c} /> : c === "m-af" ? <rect x="3" y="3" width="8" height="8" class={c} /> : c === "m-op" || c === "m-co" || c === "m-out" ? <circle cx="7" cy="7" r="4" class={c} /> : <rect x="1" y="3" width="12" height="8" class={c} />}</svg>{t(lang, k)}</li>)}</ul>
   <p class="muted">{t(lang, "map.note")}</p>
   <details><summary>{t(lang, "map.list")}</summary><div class="scroll"><table>
     <thead><tr><th>{t(lang, "col.economy")}</th><th>{t(lang, "map.site")}</th><th>{t(lang, "map.type")}</th><th>{t(lang, "col.status")}</th><th>{t(lang, "col.source")}</th></tr></thead>
-    <tbody>{sites.map((s: any) => <tr><td>{s.economy}</td><td>{s.name[lang]} <span class="muted">{s.note[lang]}</span></td><td>{t(lang, s.kind === "office" ? "map.office" : "map.fab")}</td><td>{t(lang, `map.s.${s.status}`)}</td><td><a href={s.url} rel="noopener">{sources[s.source]?.name[lang]}</a></td></tr>)}</tbody></table></div></details>
+    <tbody>{sites.map((s: any) => <tr><td>{s.economy}</td><td>{s.name[lang]} <span class="muted">{s.note[lang]}</span></td><td>{t(lang, s.kind === "office" ? "map.office" : s.kind === "affiliate" ? "map.affiliate" : "map.fab")}</td><td>{t(lang, `map.s.${s.status}`)}</td><td><a href={s.url} rel="noopener">{sources[s.source]?.name[lang]}</a></td></tr>)}</tbody></table></div></details>
 </figure>

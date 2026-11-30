@@ -1,19 +1,10 @@
-# Cómo revisar y escribir los resúmenes económicos
+# Textos del equipo editorial
 
-Los resúmenes viven en `src/content/overviews/<slug>.es.md` y `<slug>.en.md` (por ejemplo `taiwan.es.md`).
-Cada archivo empieza con:
+El sitio no incluye una sección de artículos. El equipo redacta solo un resumen por país sobre cómo participa en la cadena de TSMC.
 
-    ---
-    status: draft
-    ---
+- Resúmenes: `src/content/overviews/<pais>.es.md` (con `status: approved` para publicarse).
+- Introducción de la página principal: `src/content/team/intro.es.md`.
+- Dinámica B2B del flujo de valor: `src/content/team/flow.es.md`.
+- Referencias: `src/content/team/references.es.md`.
 
-Estados: `draft` (borrador), `in-review` (en revisión), `approved` (aprobado). El sitio solo muestra `approved`; con otro estado muestra "Resumen en preparación".
-
-## Flujo sin riesgo para el sitio
-1. Abre el archivo en GitHub y pulsa el lápiz (Edit).
-2. Escribe o corrige el texto. Toda cifra lleva su fuente.
-3. Pulsa Commit changes y elige "Create a new branch" para abrir un Pull request.
-4. El responsable revisa en Files changed. Si está bien, cambia `status` a `approved` y pulsa Merge.
-5. El sitio se actualiza solo en unos minutos.
-
-Regla: el equipo solo toca `src/content/overviews/`. Alternativa sin GitHub: un Google Doc compartido por país; el responsable pega el texto aprobado.
+Los textos se publican tal como los entrega el equipo. Para cambiarlos, se envía el nuevo texto y se reemplaza el archivo correspondiente.

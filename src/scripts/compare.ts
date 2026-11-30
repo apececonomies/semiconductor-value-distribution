@@ -22,7 +22,7 @@ if (dataEl && root) {
     const level = ind.unit === "usd" || ind.unit === "persons";
     if (modeBox) modeBox.hidden = !level;
     const mode = level && modes.some((m) => m.checked && m.value === "index");
-    const rows = (c: any): any[] => ind.rows[c.iso] || [];
+    const rows = (c: any): any[] => (ind.rows[c.iso] || []).filter((p: any) => p[2] !== "partial");
     const baseOf = (c: any) => (rows(c).find((p) => p[0] === FROM) || [])[1];
     const skipped = mode ? on.filter((c: any) => rows(c).length && !baseOf(c)) : [];
     const vals = (c: any): any[] => (mode ? (baseOf(c) ? rows(c).map((p) => [p[0], (p[1] / baseOf(c)) * 100, p[2]]) : []) : rows(c));

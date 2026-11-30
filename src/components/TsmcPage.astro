@@ -12,6 +12,8 @@ import geo from "../data/company/revenue_geography.json";
 import { countries, series, sources, fmt, FROM, TO } from "../lib/data";
 const { lang, alt } = Astro.props as { lang: Lang; alt: string };
 const x = tsmcText[lang];
+const refs: any = Object.values(import.meta.glob("../content/team/references.es.md", { eager: true }))[0];
+const flow: any = Object.values(import.meta.glob("../content/team/flow.es.md", { eager: true }))[0];
 const years = Array.from({ length: TO - FROM + 1 }, (_, i) => FROM + i);
 const metrics = [["tsmc_revenue_usd", x.revenue], ["tsmc_capex_usd", x.capex]] as const;
 const final = series("tsmc_revenue_usd", "TWN").filter((o) => o.status === "final");
@@ -31,6 +33,8 @@ const final = series("tsmc_revenue_usd", "TWN").filter((o) => o.status === "fina
           : [<tr><td>{y}</td><td colspan="5" class="muted">{t(lang, "tsmc.unverified")}</td></tr>];
       })}</tbody></table></div></div>)}
   </section>
+  {flow && <section class="g"><h2>{t(lang, "team.flow.title")}</h2><div class="prose"><flow.Content /><p class="team-note">{t(lang, "team.note")}</p></div></section>}
+  {refs && <section class="g" id="referencias"><h2>{t(lang, "team.refs.title")}</h2><div class="prose"><refs.Content /><p class="team-note">{t(lang, "team.note")}</p></div></section>}
   <section class="g"><h2>{t(lang, "geo.title")}</h2><p>{t(lang, "geo.note")}</p>
     <div class="scroll"><table><thead><tr><th>{t(lang, "geo.period")}</th>{["NA", "CN", "AP", "JP", "EMEA"].map((k) => <th>{t(lang, `geo.${k}`)}</th>)}<th>{t(lang, "col.grade")}</th><th>{t(lang, "col.source")}</th><th>{t(lang, "col.note")}</th></tr></thead>
     <tbody>{geo.map((r) => <tr><td>{r.label[lang]}</td>{["NA", "CN", "AP", "JP", "EMEA"].map((k) => <td>{(r.shares as any)[k]} %</td>)}<td><EvidenceBadge grade={r.grade as any} lang={lang} /></td>
@@ -41,7 +45,7 @@ const final = series("tsmc_revenue_usd", "TWN").filter((o) => o.status === "fina
     <h3>{x.commit}</h3><ul>{disc.support.commitments.map((c) => <li>{c.text[lang]} {c.grade && <EvidenceBadge grade={c.grade as any} lang={lang} />} {c.source_url && <a href={c.source_url} rel="noopener">{sources[c.source]?.name[lang]}</a>}</li>)}</ul>
     <h3>{x.subs}</h3><p class="muted">{x.subsNote}</p><DisclosureTable lang={lang} columns={disc.subsidiaries.columns} rows={disc.subsidiaries.rows} /></section>
   <section class="g"><h2>{x.industry}</h2><p>{x.industryNote}</p>
-    <CompareApp lang={lang} fixed="semi_exports_ic_usd" ids={["semi_exports_ic_usd"]} defaults={countries.filter((c) => c.iso3 !== "TWN").map((c) => c.iso3)} />
+    <CompareApp lang={lang} fixed="semi_exports_ic_usd" ids={["semi_exports_ic_usd"]} defaults={countries.map((c) => c.iso3)} />
     <p class="status">{x.taiwan}</p></section>
   <section class="g"><h2>{x.limits}</h2><p>{x.limitsIntro}</p>
     <ul>{x.items.map((i) => <li><strong>{i.name}.</strong> {i.why} <span class="muted">{i.plan}</span></li>)}</ul></section>

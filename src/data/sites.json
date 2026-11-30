@@ -155,19 +155,19 @@
   "id": "kor-office",
   "economy": "KOR",
   "name": {
-   "es": "Oficina de TSMC (atención al cliente, sin fábrica)",
-   "en": "TSMC office (customer support, no fab)"
+   "es": "TSMC Korea (oficina de atención al cliente, sin fábrica)",
+   "en": "TSMC Korea (customer support office, no fab)"
   },
   "kind": "office",
   "status": "operating",
-  "lat": 36.5,
-  "lon": 127.8,
+  "lat": 37.5,
+  "lon": 127.03,
   "inScope": true,
   "source": "tsmc_corp",
-  "url": "https://www.tsmc.com/english/aboutTSMC/index.htm",
+  "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf",
   "note": {
-   "es": "La fuente no precisa la ciudad; posición a nivel de país.",
-   "en": "The source does not name the city; position at country level."
+   "es": "Dirección en Seúl (Gangnam-gu) según el informe anual 2025. Posición aproximada.",
+   "en": "Address in Seoul (Gangnam-gu) per the 2025 annual report. Position approximate."
   }
  },
  {
@@ -187,6 +187,25 @@
   "note": {
    "es": "Fuera de las nueve economías del análisis. La construcción comenzó en 2024.",
    "en": "Outside the nine economies in the analysis. Construction began in 2024."
+  }
+ },
+ {
+  "id": "sgp-ssmc",
+  "economy": "SGP",
+  "name": {
+   "es": "SSMC, Singapur (empresa conjunta con NXP)",
+   "en": "SSMC, Singapore (joint venture with NXP)"
+  },
+  "kind": "affiliate",
+  "status": "operating",
+  "lat": 1.38,
+  "lon": 103.95,
+  "inScope": true,
+  "source": "tsmc_ir",
+  "url": "https://investor.tsmc.com/static/annualReports/2014/english/e_5_6.html",
+  "note": {
+   "es": "TSMC es socio de la empresa conjunta. En 2006 la prensa reportó su participación en 38.8 % frente a 61.2 % de NXP; no la verificamos con el informe 2025. Posición aproximada.",
+   "en": "TSMC is a partner in the joint venture. In 2006 press reported its stake at 38.8% against NXP's 61.2%; we have not verified it against the 2025 report. Position approximate."
   }
  }
 ]

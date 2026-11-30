@@ -66,3 +66,7 @@ th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--rule)}t
 .m-of{fill:#fff;stroke:var(--ink);stroke-width:1.5}.m-out{fill:#fff;stroke:var(--muted);stroke-width:1.2;opacity:.7}
 .legend{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:0;margin:.5rem 0;font-size:.85rem}.legend li{display:inline-flex;align-items:center;gap:.4rem}
 .map details{margin-top:.5rem}.map summary{cursor:pointer;color:var(--accent-deep)}
+.m-af{fill:#fff;stroke:var(--ink);stroke-width:1.5}
+.team-note{font-size:.8rem;color:var(--muted)}
+.cell-g{margin-left:.3rem}
+.tl{list-style:none;padding:0;margin:0}.tl li{padding:.5rem 0;border-bottom:1px solid var(--rule)}.tl b{display:inline-block;min-width:5.5rem}

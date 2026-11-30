@@ -1,0 +1,251 @@
+{
+ "findings": [
+  {
+   "es": "Los ingresos de TSMC dependen cada vez más de clientes con sede en Norteamérica: 68 % en 2023, 70 % en 2024 y 75 % en 2025, y 76 % en el primer trimestre de 2026. La participación de clientes con sede en China bajó de 12 % a 9 % entre 2023 y 2025, y fue 7 % en el primer trimestre de 2026. La región identifica dónde tiene su sede el cliente, no dónde se fabrica o se usa el chip.",
+   "en": "TSMC's revenue depends increasingly on customers headquartered in North America: 68% in 2023, 70% in 2024 and 75% in 2025, and 76% in the first quarter of 2026. The share of customers headquartered in China fell from 12% to 9% between 2023 and 2025 and was 7% in the first quarter of 2026. The region shows where the customer is headquartered, not where the chip is made or used.",
+   "grades": [
+    "B"
+   ],
+   "links": [
+    {
+     "label": {
+      "es": "Informe 4T24",
+      "en": "4Q24 report"
+     },
+     "url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/qr/phase4_reports/2025-01/aecc9a6fffb8a1f01f8151e475ad0391860fd7a8/4Q24ManagementReport.pdf"
+    },
+    {
+     "label": {
+      "es": "Informe anual 2025",
+      "en": "2025 annual report"
+     },
+     "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf"
+    },
+    {
+     "label": {
+      "es": "Informe 1T26",
+      "en": "1Q26 report"
+     },
+     "url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-04/5508a9df8981f587c73dbfaf9f577f142e22bbb1/1Q26ManagementReport.pdf"
+    }
+   ]
+  },
+  {
+   "es": "TSMC ya tiene fábricas fuera de Taiwán en China, Japón y Estados Unidos, y construye otras en Japón, Estados Unidos y Alemania. En Arizona la primera instalación produce en volumen desde el cuarto trimestre de 2024 y en 2025 comenzó la tercera; en Kumamoto la primera produce desde fines de 2024 y en 2025 comenzó la segunda. En los documentos revisados TSMC no divulga su capacidad por economía, así que no podemos medir qué parte de la producción está fuera de Taiwán.",
+   "en": "TSMC already has fabs outside Taiwan in China, Japan and the United States, and is building others in Japan, the United States and Germany. In Arizona the first facility has been in volume production since the fourth quarter of 2024 and the third began construction in 2025; in Kumamoto the first has produced since late 2024 and the second began construction in 2025. In the documents reviewed TSMC does not disclose capacity by economy, so we cannot measure what share of production is outside Taiwan.",
+   "grades": [
+    "B"
+   ],
+   "links": [
+    {
+     "label": {
+      "es": "Informe anual 2025",
+      "en": "2025 annual report"
+     },
+     "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf"
+    }
+   ]
+  },
+  {
+   "es": "Los gobiernos están financiando parte de la expansión en el extranjero. Las filiales de TSMC en Estados Unidos, Alemania, Japón y China recibieron, combinados, NT$8.0 mil millones en el primer semestre de 2024 y NT$67.1 mil millones en el primero de 2025; la prensa reporta NT$75.2 y NT$76.3 mil millones para los años completos. Los techos anunciados son: hasta US$6,600 millones de Estados Unidos (acuerdo de noviembre de 2024, con condiciones), hasta ¥476 mil millones (2022) y ¥732 mil millones (2024) de Japón, y €5 mil millones aprobados por la Comisión Europea para Alemania (agosto de 2024). Un techo no es un pago, y no hay desglose de lo recibido por gobierno.",
+   "en": "Governments are financing part of the overseas expansion. TSMC's subsidiaries in the United States, Germany, Japan and China together received NT$8.0 billion in the first half of 2024 and NT$67.1 billion in the first half of 2025; press reports NT$75.2 and NT$76.3 billion for the full years. The announced ceilings are: up to US$6.6 billion from the United States (November 2024 agreement, with conditions), up to ¥476 billion (2022) and ¥732 billion (2024) from Japan, and €5 billion approved by the European Commission for Germany (August 2024). A ceiling is not a payment, and there is no split of amounts received by government.",
+   "grades": [
+    "B",
+    "C",
+    "D"
+   ],
+   "links": [
+    {
+     "label": {
+      "es": "Estados financieros 1S25",
+      "en": "H1 2025 financial statements"
+     },
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000097/tsmc2025q2consolidatedfina.htm"
+    },
+    {
+     "label": {
+      "es": "Acuerdo CHIPS (3T24)",
+      "en": "CHIPS agreement (Q3 2024)"
+     },
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+    },
+    {
+     "label": {
+      "es": "METI 2022",
+      "en": "METI 2022"
+     },
+     "url": "https://www.meti.go.jp/english/speeches/press_conferences/2022/0617001.html"
+    },
+    {
+     "label": {
+      "es": "METI 2025",
+      "en": "METI 2025"
+     },
+     "url": "https://www.meti.go.jp/english/speeches/press_conferences/2025/0606001.html"
+    },
+    {
+     "label": {
+      "es": "Comisión Europea",
+      "en": "European Commission"
+     },
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-approves-eu5-billion-german-state-aid-measure-support-esmc-setting-new-semiconductor"
+    },
+    {
+     "label": {
+      "es": "Prensa",
+      "en": "Press"
+     },
+     "url": "https://www.taiwannews.com.tw/zh/news/6310741"
+    }
+   ]
+  },
+  {
+   "es": "La empresa conserva la mayor parte de su utilidad como empresa global: en 2025 TSMC obtuvo una utilidad neta de NT$1,717.9 mil millones (46.4 % más que en 2024), pagó NT$267.6 mil millones en impuestos y distribuyó NT$466.8 mil millones en dividendos; la tasa efectiva fue 16.0 %. Son totales mundiales: no es posible asignar esa utilidad, esos impuestos o esos dividendos a economías concretas con los datos disponibles.",
+   "en": "As a global company, TSMC keeps most of its profit: in 2025 it earned net income of NT$1,717.9 billion (46.4% more than in 2024), paid NT$267.6 billion in taxes and distributed NT$466.8 billion in dividends; the effective rate was 16.0%. These are worldwide totals: with the data available it is not possible to assign that profit, those taxes or those dividends to specific economies.",
+   "grades": [
+    "B"
+   ],
+   "links": [
+    {
+     "label": {
+      "es": "Estados financieros 2025",
+      "en": "2025 financial statements"
+     },
+     "url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf"
+    }
+   ]
+  }
+ ],
+ "cannot": {
+  "es": [
+   "Cuánto valor retiene cada economía: no hay una medida de valor agregado ligada a TSMC por economía.",
+   "Cuánto empleo corresponde a cada economía: TSMC solo divulga más de 90,000 empleados en el mundo.",
+   "Cuántos impuestos recauda cada economía: el gasto de impuestos de TSMC es un total mundial.",
+   "Cuál es el retorno de los apoyos públicos: los subsidios se reportan agregados y no hay ingresos fiscales por economía.",
+   "Qué parte de la cadena (materiales, equipos, empaquetado) se realiza en cada economía: el texto del equipo editorial la describe, pero no hay una serie verificada que la mida."
+  ],
+  "en": [
+   "How much value each economy retains: there is no value-added measure tied to TSMC by economy.",
+   "How much employment belongs to each economy: TSMC only discloses more than 90,000 employees worldwide.",
+   "How much tax each economy collects: TSMC's tax expense is a worldwide total.",
+   "What the return on public support is: subsidies are reported combined and there is no tax revenue by economy.",
+   "Which part of the chain (materials, equipment, packaging) takes place in each economy: the editorial team's text describes it, but there is no verified series that measures it."
+  ]
+ },
+ "would": {
+  "es": [
+   "Tablas insumo-producto por industria (por ejemplo OECD TiVA o BAD) para medir valor agregado doméstico en electrónica y semiconductores, siempre como medida de industria y no de TSMC.",
+   "Un desglose de empleo por economía en los informes de sostenibilidad de TSMC.",
+   "Impuestos por jurisdicción en el Formulario 20-F.",
+   "Subsidios desglosados por gobierno en los estados financieros.",
+   "Datos de proveedores, empaquetado y equipos por economía, de fuentes como SEMI.",
+   "Las exportaciones de circuitos integrados de Taiwán de 2020, 2021 y 2025 completo."
+  ],
+  "en": [
+   "Input-output tables by industry (for example OECD TiVA or ADB) to measure domestic value added in electronics and semiconductors, always as an industry measure and not as TSMC's.",
+   "A breakdown of employment by economy in TSMC's sustainability reports.",
+   "Taxes by jurisdiction in the Form 20-F.",
+   "Subsidies broken down by government in the financial statements.",
+   "Supplier, packaging and equipment data by economy, from sources such as SEMI.",
+   "Taiwan's integrated circuit exports for 2020, 2021 and full-year 2025."
+  ]
+ },
+ "timeline": [
+  {
+   "d": "2022-06",
+   "es": "Japón (METI) autoriza hasta ¥476 mil millones para la primera fábrica de JASM.",
+   "en": "Japan (METI) authorizes up to ¥476 billion for JASM's first fab.",
+   "grade": "C",
+   "url": "https://www.meti.go.jp/english/speeches/press_conferences/2022/0617001.html"
+  },
+  {
+   "d": "2024-02",
+   "es": "Japón (METI) aprueba el plan de la segunda fábrica de Kumamoto, con hasta ¥732 mil millones.",
+   "en": "Japan (METI) approves the plan for the second Kumamoto fab, with up to ¥732 billion.",
+   "grade": "C",
+   "url": "https://www.meti.go.jp/english/speeches/press_conferences/2025/0606001.html"
+  },
+  {
+   "d": "2024-08",
+   "es": "La Comisión Europea aprueba €5 mil millones de ayuda alemana para la fábrica de ESMC en Dresde.",
+   "en": "The European Commission approves €5 billion of German aid for the ESMC fab in Dresden.",
+   "grade": "C",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-approves-eu5-billion-german-state-aid-measure-support-esmc-setting-new-semiconductor"
+  },
+  {
+   "d": "2024-11",
+   "es": "Acuerdo con el Departamento de Comercio de EE. UU.: hasta US$6,600 millones para TSMC Arizona.",
+   "en": "Agreement with the US Department of Commerce: up to US$6.6 billion for TSMC Arizona.",
+   "grade": "B",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000126/tsmc2024q3consolidatedfina.htm"
+  },
+  {
+   "d": "2024 (4T)",
+   "es": "Arizona y Kumamoto inician producción en volumen de su primera instalación; comienza la construcción en Dresde.",
+   "en": "Arizona and Kumamoto start volume production at their first facility; construction begins in Dresden.",
+   "grade": "B",
+   "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf"
+  },
+  {
+   "d": "2025",
+   "es": "Comienzan la tercera instalación en Arizona y la segunda en Kumamoto.",
+   "en": "The third facility in Arizona and the second in Kumamoto begin construction.",
+   "grade": "B",
+   "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch2.pdf"
+  },
+  {
+   "d": "2026-02",
+   "es": "Japón indica que evalúa el plan actualizado de la segunda fábrica de Kumamoto; el presupuesto aprobado sigue en hasta ¥732 mil millones.",
+   "en": "Japan says it is considering the updated plan for the second Kumamoto fab; the approved budget remains up to ¥732 billion.",
+   "grade": "C",
+   "url": "https://www.meti.go.jp/english/speeches/press_conferences/2026/0210001.html"
+  }
+ ],
+ "support": {
+  "USA": {
+   "es": "Hasta US$6,600 millones (acuerdo CHIPS, techo condicionado)",
+   "en": "Up to US$6.6 billion (CHIPS agreement, conditional ceiling)",
+   "grade": "B"
+  },
+  "JPN": {
+   "es": "Hasta ¥476 mil millones (1.ª fábrica) y ¥732 mil millones (2.ª); techos",
+   "en": "Up to ¥476 billion (1st fab) and ¥732 billion (2nd); ceilings",
+   "grade": "C"
+  },
+  "CHN": {
+   "es": "TSMC Nanjing recibió subsidios del gobierno chino; monto no desglosado",
+   "en": "TSMC Nanjing received subsidies from the Chinese government; amount not broken down",
+   "grade": "B"
+  },
+  "SGP": {
+   "es": "Sin dato verificado (afiliada SSMC)",
+   "en": "No verified figure (SSMC affiliate)",
+   "grade": null
+  },
+  "TWN": {
+   "es": "Sin dato verificado",
+   "en": "No verified figure",
+   "grade": null
+  },
+  "KOR": {
+   "es": "No aplica: sin fábricas de TSMC",
+   "en": "Not applicable: no TSMC fabs",
+   "grade": null
+  },
+  "MYS": {
+   "es": "No aplica: sin fábricas de TSMC",
+   "en": "Not applicable: no TSMC fabs",
+   "grade": null
+  },
+  "PHL": {
+   "es": "No aplica: sin fábricas de TSMC",
+   "en": "Not applicable: no TSMC fabs",
+   "grade": null
+  },
+  "VNM": {
+   "es": "No aplica: sin fábricas de TSMC",
+   "en": "Not applicable: no TSMC fabs",
+   "grade": null
+  }
+ }
+}

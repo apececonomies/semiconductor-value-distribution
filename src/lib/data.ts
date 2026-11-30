@@ -15,4 +15,4 @@ export const indicators = registry.indicators;
 export const sources: Record<string, any> = Object.fromEntries(sourcesRaw.map((s) => [s.id, s]));
 export const series = (ind: string, iso: string): Obs[] =>
   (byInd[ind] ?? []).filter((o) => o.country === iso && o.year >= FROM && o.year <= TO).sort((a, b) => a.year - b.year);
-export const latest = (ind: string, iso: string): Obs | undefined => series(ind, iso).filter((o) => o.status !== "projection").pop();
+export const latest = (ind: string, iso: string): Obs | undefined => series(ind, iso).filter((o) => o.status !== "projection" && o.status !== "partial").pop();

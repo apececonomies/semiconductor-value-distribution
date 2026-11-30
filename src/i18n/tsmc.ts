@@ -14,7 +14,7 @@ export const tsmcText: Record<Lang, any> = {
     revenue: "Ingresos consolidados de TSMC (US$)", capex: "Gasto de capital de TSMC (US$)",
     industry: "Industria: exportaciones de circuitos integrados (HS 8542)",
     industryNote: "Valor de las exportaciones de la partida HS 8542 al mundo, según lo reportan los países a UN Comtrade. Mide mercancía que cruza la frontera, no quién retiene el valor, y no es atribuible a TSMC. Un chip enviado a empaquetado y reexportado se cuenta más de una vez entre economías.",
-    taiwan: "Taiwán no está incluido. Su aduana publica datos por código HS, pero no pudimos verificar una serie anual de HS 8542; la prensa usa la categoría más amplia de componentes electrónicos. UN Comtrade lista a Taiwán como Other Asia, nes y no la usamos sin verificar.",
+    taiwan: "Taiwán se incluye con los datos de 2022 a 2024 de su aduana (reproducidos por el Servicio Comercial de EE. UU.); el primer semestre de 2025 es año parcial y no se grafica. No hay dato verificado de 2020 y 2021. UN Comtrade lista a Taiwán como Other Asia, nes y no lo usamos sin verificar.",
     limits: "Lo que todavía no podemos medir", limitsIntro: "Estas preguntas siguen abiertas. No publicamos cifras donde no hay una fuente confiable.",
     items: [
       { name: "Valor agregado doméstico", why: "Requiere tablas insumo-producto por industria, no por empresa.", plan: "OECD TiVA y tablas del BAD, etapa siguiente." },
@@ -37,7 +37,7 @@ export const tsmcText: Record<Lang, any> = {
     revenue: "TSMC consolidated revenue (US$)", capex: "TSMC capital expenditure (US$)",
     industry: "Industry: integrated circuit exports (HS 8542)",
     industryNote: "Value of exports under HS 8542 to the world, as countries report them to UN Comtrade. It measures goods crossing a border, not who keeps the value, and cannot be attributed to TSMC. A chip sent for packaging and re-exported is counted more than once across economies.",
-    taiwan: "Taiwan is not included. Its customs authority publishes data by HS code, but we could not verify an annual HS 8542 series; press reports use the broader electronic components category. UN Comtrade lists Taiwan as Other Asia, nes and we do not use it without verification.",
+    taiwan: "Taiwan is included with 2022 to 2024 data from its customs authority (reproduced by the US Commercial Service); the first half of 2025 is a partial year and is not charted. There is no verified figure for 2020 and 2021. UN Comtrade lists Taiwan as Other Asia, nes and we do not use it without verification.",
     limits: "What we cannot measure yet", limitsIntro: "These questions remain open. We do not publish figures where there is no reliable source.",
     items: [
       { name: "Domestic value added", why: "Needs input-output tables by industry, not by company.", plan: "OECD TiVA and ADB tables, next stage." },

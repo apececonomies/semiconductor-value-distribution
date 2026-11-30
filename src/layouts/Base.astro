@@ -6,8 +6,8 @@ interface Props { lang: Lang; alt: string; title?: string }
 const { lang, alt, title } = Astro.props;
 const home = u(lang === "es" ? "/" : "/en/");
 const nav = lang === "es"
-  ? [["/paises", "nav.countries"], ["/indicadores", "nav.indicators"], ["/comparar", "nav.compare"], ["/regiones", "nav.regions"], ["/tsmc", "nav.tsmc"]]
-  : [["/en/countries", "nav.countries"], ["/en/indicators", "nav.indicators"], ["/en/compare", "nav.compare"], ["/en/regions", "nav.regions"], ["/en/tsmc", "nav.tsmc"]];
+  ? [["/paises", "nav.countries"], ["/indicadores", "nav.indicators"], ["/comparar", "nav.compare"], ["/regiones", "nav.regions"], ["/tsmc", "nav.tsmc"], ["/conclusiones", "nav.conclusions"]]
+  : [["/en/countries", "nav.countries"], ["/en/indicators", "nav.indicators"], ["/en/compare", "nav.compare"], ["/en/regions", "nav.regions"], ["/en/tsmc", "nav.tsmc"], ["/en/conclusions", "nav.conclusions"]];
 const other: Lang = lang === "es" ? "en" : "es";
 const pageTitle = title ? `${title} | ${t(lang, "site.name")}` : t(lang, "site.name");
 ---
