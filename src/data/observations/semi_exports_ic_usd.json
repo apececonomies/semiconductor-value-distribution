@@ -1,10 +1,10 @@
 {
  "indicator": "semi_exports_ic_usd",
- "updated": "2026-11-30T00:15:26.044Z",
+ "updated": "2026-11-30T07:04:40.086Z",
  "observations": [
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "CHN",
    "year": 2020,
    "value": 116989221967,
@@ -16,7 +16,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "CHN",
    "year": 2021,
    "value": 154221191756,
@@ -28,7 +28,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "CHN",
    "year": 2022,
    "value": 154524110996,
@@ -40,7 +40,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "CHN",
    "year": 2023,
    "value": 136335025390,
@@ -52,7 +52,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "CHN",
    "year": 2024,
    "value": 159747196497,
@@ -64,7 +64,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "CHN",
    "year": 2025,
    "value": 202695728224,
@@ -76,7 +76,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "JPN",
    "year": 2020,
    "value": 28880685724.671,
@@ -88,7 +88,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "JPN",
    "year": 2021,
    "value": 34011057037.999,
@@ -100,7 +100,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "JPN",
    "year": 2022,
    "value": 33627038485.197,
@@ -112,7 +112,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "JPN",
    "year": 2023,
    "value": 30788027604.499,
@@ -124,7 +124,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "JPN",
    "year": 2024,
    "value": 32453870194.696,
@@ -136,7 +136,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "JPN",
    "year": 2025,
    "value": 35101005421.572,
@@ -148,7 +148,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "KOR",
    "year": 2020,
    "value": 82884355424,
@@ -160,7 +160,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "KOR",
    "year": 2021,
    "value": 109296681667,
@@ -172,7 +172,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "KOR",
    "year": 2022,
    "value": 112847160489,
@@ -184,7 +184,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "KOR",
    "year": 2023,
    "value": 86134555070,
@@ -196,7 +196,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "KOR",
    "year": 2024,
    "value": 120189285084,
@@ -208,7 +208,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "KOR",
    "year": 2025,
    "value": 142827049454,
@@ -220,7 +220,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "MYS",
    "year": 2020,
    "value": 49255244550.672,
@@ -232,7 +232,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "MYS",
    "year": 2021,
    "value": 59635043722.316,
@@ -244,7 +244,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "MYS",
    "year": 2022,
    "value": 78556470551.431,
@@ -256,7 +256,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "MYS",
    "year": 2023,
    "value": 74725265636.388,
@@ -268,7 +268,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "MYS",
    "year": 2024,
    "value": 76603792472.428,
@@ -280,7 +280,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "MYS",
    "year": 2025,
    "value": 145602235341.395,
@@ -292,7 +292,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "PHL",
    "year": 2020,
    "value": 23691059934,
@@ -304,7 +304,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "PHL",
    "year": 2021,
    "value": 24074216323,
@@ -316,7 +316,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "PHL",
    "year": 2022,
    "value": 28943505451,
@@ -328,7 +328,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "PHL",
    "year": 2023,
    "value": 26270668020,
@@ -340,7 +340,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "PHL",
    "year": 2024,
    "value": 22906161307,
@@ -352,7 +352,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "PHL",
    "year": 2025,
    "value": 29059575475,
@@ -364,7 +364,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "SGP",
    "year": 2020,
    "value": 86222362440.631,
@@ -376,7 +376,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "SGP",
    "year": 2021,
    "value": 112436937971.115,
@@ -388,7 +388,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "SGP",
    "year": 2022,
    "value": 121992934040.502,
@@ -400,7 +400,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "SGP",
    "year": 2023,
    "value": 104450773511.433,
@@ -412,7 +412,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "SGP",
    "year": 2024,
    "value": 119136929087.621,
@@ -424,7 +424,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "SGP",
    "year": 2025,
    "value": 135510577022.349,
@@ -436,7 +436,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2022,
    "value": 184136000000,
@@ -448,7 +448,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2023,
    "value": 166621000000,
@@ -460,7 +460,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2024,
    "value": 165042000000,
@@ -472,7 +472,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2025,
    "value": 92514000000,
@@ -484,7 +484,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "USA",
    "year": 2020,
    "value": 44212664301,
@@ -496,7 +496,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "USA",
    "year": 2021,
    "value": 52816874085,
@@ -508,7 +508,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "USA",
    "year": 2022,
    "value": 51623041691,
@@ -520,7 +520,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "USA",
    "year": 2023,
    "value": 43556975377,
@@ -532,7 +532,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "USA",
    "year": 2024,
    "value": 50634521686,
@@ -544,7 +544,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "USA",
    "year": 2025,
    "value": 51502401898,
@@ -556,7 +556,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "VNM",
    "year": 2020,
    "value": 13952338911.801,
@@ -568,7 +568,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "VNM",
    "year": 2021,
    "value": 14493984589.155,
@@ -580,7 +580,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "VNM",
    "year": 2022,
    "value": 13257879104.012,
@@ -592,7 +592,7 @@
   },
   {
    "grade": "A",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "VNM",
    "year": 2023,
    "value": 12246715320.083,

@@ -1,10 +1,10 @@
 {
  "indicator": "tsmc_revenue_usd",
- "updated": "2026-11-30T00:15:26.044Z",
+ "updated": "2026-11-30T07:04:40.086Z",
  "observations": [
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2020,
    "value": 45510000000,
@@ -16,7 +16,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2021,
    "value": 56820000000,
@@ -28,7 +28,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2022,
    "value": 75880000000,
@@ -40,7 +40,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2023,
    "value": 69300000000,
@@ -52,7 +52,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2024,
    "value": 90080000000,
@@ -64,7 +64,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2025,
    "value": 122424000000,
@@ -76,7 +76,7 @@
   },
   {
    "grade": "B",
-   "retrieved_at": "2026-11-30T00:15:26.044Z",
+   "retrieved_at": "2026-11-30T07:04:40.086Z",
    "country": "TWN",
    "year": 2026,
    "value": 122820000000,
